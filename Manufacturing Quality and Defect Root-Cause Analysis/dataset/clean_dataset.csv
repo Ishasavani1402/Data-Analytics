@@ -1,0 +1,901 @@
+batch_id,production_date,quarter,production_line,shift,product_model,supplier,material,units_inspected,good_units,defects_found,defect_rate_pct,primary_defect_category,severity,rework_cost_inr,scrap_cost_inr,downtime_minutes,customer_returns,production_month,production_month_name
+B-2026-0104,2026-01-01,Q1 2026,Line C,Night,Smartphone X1,Orion Plastics,Display Module,1000,983,17,1.7,Soldering Issue,Minor,3651.21,232.92,12,1,1,January
+B-2026-0303,2026-01-01,Q1 2026,Line D,Evening,Smartphone X2,Apex Components,PCB,1000,980,20,2.0,Camera Misalignment,Major,4295.54,274.02,16,1,1,January
+B-2026-0381,2026-01-01,Q1 2026,Line D,Evening,Smartwatch S2,Vertex Materials,Display Module,1000,984,16,1.6,Display Defect,Minor,3436.43,219.22,1,1,1,January
+B-2026-0233,2026-01-02,Q1 2026,Line B,Morning,Smartphone X1,Vertex Materials,Charging Port,1000,986,14,1.4,Display Defect,Major,3006.88,191.81,11,0,1,January
+B-2026-0300,2026-01-02,Q1 2026,Line A,Morning,Smartphone X1,Nova Electronics,Display Module,1000,978,22,2.2,Soldering Issue,Minor,4725.1,301.42,14,1,1,January
+B-2026-0369,2026-01-02,Q1 2026,Line C,Evening,Smartphone Lite,Prime Circuits,Camera Module,1000,980,20,2.0,Soldering Issue,Minor,4295.54,274.02,18,1,1,January
+B-2026-0410,2026-01-02,Q1 2026,Line A,Night,Smartwatch S2,Apex Components,Back Cover,1000,987,13,1.3,Charging Failure,Minor,2792.1,178.11,5,0,1,January
+B-2026-0415,2026-01-02,Q1 2026,Line D,Evening,Wireless Earbuds,Vertex Materials,Back Cover,1000,981,19,1.9,Charging Failure,Major,4080.77,260.32,13,1,1,January
+B-2026-0138,2026-01-03,Q1 2026,Line A,Night,Smartwatch S2,Nova Electronics,PCB,1000,974,26,2.6,Soldering Issue,Minor,5584.21,356.22,28,1,1,January
+B-2026-0170,2026-01-03,Q1 2026,Line A,Morning,Smartphone X2,Nova Electronics,Charging Port,1000,984,16,1.6,Charging Failure,Major,3436.43,219.22,17,1,1,January
+B-2026-0272,2026-01-03,Q1 2026,Line B,Evening,Smartwatch S2,Vertex Materials,PCB,1000,971,29,2.9,Battery Fault,Major,6228.54,397.33,14,1,1,January
+B-2026-0385,2026-01-03,Q1 2026,Line B,Evening,Wireless Earbuds,Prime Circuits,PCB,1000,982,18,1.8,Soldering Issue,Minor,3865.99,246.62,14,1,1,January
+B-2026-0429,2026-01-03,Q1 2026,Line A,Night,Smartphone Lite,Nova Electronics,Back Cover,1000,981,19,1.9,Display Defect,Minor,4080.77,260.32,15,1,1,January
+B-2026-0056,2026-01-04,Q1 2026,Line A,Morning,Smartphone X2,Prime Circuits,Back Cover,1000,981,19,1.9,Display Defect,Major,4080.77,260.32,28,1,1,January
+B-2026-0117,2026-01-04,Q1 2026,Line D,Evening,Smartwatch S2,Nova Electronics,Charging Port,1000,975,25,2.5,Display Defect,Minor,5369.43,342.52,20,1,1,January
+B-2026-0147,2026-01-04,Q1 2026,Line B,Evening,Smartphone X2,Nova Electronics,Battery Cell,1000,976,24,2.4,Display Defect,Major,5154.65,328.82,11,1,1,January
+B-2026-0250,2026-01-04,Q1 2026,Line B,Morning,Smartphone Lite,Orion Plastics,Battery Cell,1000,979,21,2.1,Battery Fault,Minor,4510.32,287.72,24,1,1,January
+B-2026-0328,2026-01-04,Q1 2026,Line A,Morning,Smartphone Lite,Orion Plastics,Display Module,1000,974,26,2.6,PCB Failure,Minor,5584.21,356.22,17,1,1,January
+B-2026-0352,2026-01-05,Q1 2026,Line D,Night,Smartphone Lite,Vertex Materials,Charging Port,1000,977,23,2.3,Cosmetic Damage,Minor,4939.87,315.12,13,1,1,January
+B-2026-0397,2026-01-05,Q1 2026,Line B,Evening,Smartphone X1,Vertex Materials,Battery Cell,1000,986,14,1.4,Battery Fault,Minor,3006.88,191.81,21,0,1,January
+B-2026-0036,2026-01-06,Q1 2026,Line A,Night,Smartwatch S2,Apex Components,Display Module,1000,978,22,2.2,Soldering Issue,Minor,4725.1,301.42,14,1,1,January
+B-2026-0150,2026-01-06,Q1 2026,Line A,Night,Smartwatch S2,Apex Components,Display Module,1000,982,18,1.8,Cosmetic Damage,Major,3865.99,246.62,20,1,1,January
+B-2026-0279,2026-01-06,Q1 2026,Line C,Morning,Smartphone Lite,Nova Electronics,PCB,1000,979,21,2.1,Charging Failure,Critical,4510.32,287.72,17,1,1,January
+B-2026-0045,2026-01-07,Q1 2026,Line A,Night,Smartphone X2,Apex Components,Battery Cell,1000,991,9,0.9,Soldering Issue,Minor,1932.99,123.31,12,0,1,January
+B-2026-0069,2026-01-07,Q1 2026,Line A,Morning,Wireless Earbuds,Orion Plastics,PCB,1000,981,19,1.9,Soldering Issue,Minor,4080.77,260.32,5,1,1,January
+B-2026-0387,2026-01-07,Q1 2026,Line C,Evening,Smartphone X2,Apex Components,Camera Module,1000,982,18,1.8,Soldering Issue,Minor,3865.99,246.62,18,1,1,January
+B-2026-0007,2026-01-08,Q1 2026,Line B,Morning,Smartphone X1,Vertex Materials,Display Module,1000,988,12,1.2,Camera Misalignment,Major,2577.33,164.41,13,0,1,January
+B-2026-0127,2026-01-08,Q1 2026,Line A,Morning,Wireless Earbuds,Apex Components,Battery Cell,1000,985,15,1.5,PCB Failure,Major,3221.66,205.51,16,1,1,January
+B-2026-0196,2026-01-08,Q1 2026,Line C,Night,Smartphone X2,Vertex Materials,Display Module,1000,976,24,2.4,Charging Failure,Major,5154.65,328.82,10,1,1,January
+B-2026-0217,2026-01-08,Q1 2026,Line A,Night,Smartphone X1,Orion Plastics,Back Cover,1000,985,15,1.5,Display Defect,Minor,3221.66,205.51,19,1,1,January
+B-2026-0246,2026-01-08,Q1 2026,Line B,Morning,Smartwatch S2,Apex Components,Battery Cell,1000,988,12,1.2,Display Defect,Minor,2577.33,164.41,14,0,1,January
+B-2026-0280,2026-01-08,Q1 2026,Line C,Night,Wireless Earbuds,Apex Components,Charging Port,1000,986,14,1.4,PCB Failure,Minor,3006.88,191.81,7,0,1,January
+B-2026-0431,2026-01-08,Q1 2026,Line B,Night,Smartphone X2,Prime Circuits,Back Cover,1000,988,12,1.2,Display Defect,Minor,2577.33,164.41,10,0,1,January
+B-2026-0439,2026-01-08,Q1 2026,Line A,Night,Smartphone X2,Orion Plastics,PCB,1000,980,20,2.0,PCB Failure,Major,4295.54,274.02,20,1,1,January
+B-2026-0001,2026-01-09,Q1 2026,Line D,Evening,Wireless Earbuds,Vertex Materials,Battery Cell,1000,987,13,1.3,Battery Fault,Minor,2792.1,178.11,14,0,1,January
+B-2026-0010,2026-01-09,Q1 2026,Line D,Evening,Smartphone X1,Orion Plastics,Charging Port,1000,979,21,2.1,Camera Misalignment,Critical,4510.32,287.72,18,1,1,January
+B-2026-0033,2026-01-09,Q1 2026,Line A,Night,Smartphone X1,Apex Components,Camera Module,1000,983,17,1.7,Camera Misalignment,Minor,3651.21,232.92,22,1,1,January
+B-2026-0087,2026-01-09,Q1 2026,Line B,Morning,Smartphone X2,Orion Plastics,Charging Port,1000,986,14,1.4,Camera Misalignment,Critical,3006.88,191.81,10,0,1,January
+B-2026-0133,2026-01-09,Q1 2026,Line D,Morning,Smartphone X2,Orion Plastics,Camera Module,1000,990,10,1.0,Charging Failure,Minor,2147.77,137.01,18,0,1,January
+B-2026-0172,2026-01-09,Q1 2026,Line D,Evening,Smartphone X1,Apex Components,PCB,1000,985,15,1.5,Charging Failure,Minor,3221.66,205.51,1,1,1,January
+B-2026-0218,2026-01-09,Q1 2026,Line C,Morning,Smartphone X1,Vertex Materials,Display Module,1000,991,9,0.9,Battery Fault,Critical,1932.99,123.31,13,0,1,January
+B-2026-0243,2026-01-09,Q1 2026,Line D,Morning,Smartwatch S2,Apex Components,Charging Port,1000,983,17,1.7,Display Defect,Minor,3651.21,232.92,23,1,1,January
+B-2026-0359,2026-01-09,Q1 2026,Line B,Night,Wireless Earbuds,Nova Electronics,Camera Module,1000,993,7,0.7,Display Defect,Critical,1503.44,95.91,6,0,1,January
+B-2026-0376,2026-01-09,Q1 2026,Line B,Evening,Smartphone X1,Prime Circuits,Display Module,1000,982,18,1.8,PCB Failure,Minor,3865.99,246.62,19,1,1,January
+B-2026-0171,2026-01-10,Q1 2026,Line B,Night,Smartphone X2,Nova Electronics,Charging Port,1000,978,22,2.2,Battery Fault,Minor,4725.1,301.42,21,1,1,January
+B-2026-0258,2026-01-10,Q1 2026,Line C,Evening,Smartphone X2,Vertex Materials,Back Cover,1000,981,19,1.9,PCB Failure,Major,4080.77,260.32,20,1,1,January
+B-2026-0310,2026-01-10,Q1 2026,Line A,Morning,Smartphone X1,Nova Electronics,Display Module,1000,986,14,1.4,Charging Failure,Major,3006.88,191.81,14,0,1,January
+B-2026-0322,2026-01-10,Q1 2026,Line B,Evening,Smartphone Lite,Orion Plastics,Display Module,1000,980,20,2.0,Battery Fault,Major,4295.54,274.02,16,1,1,January
+B-2026-0120,2026-01-11,Q1 2026,Line D,Morning,Smartwatch S2,Nova Electronics,Back Cover,1000,987,13,1.3,Charging Failure,Major,2792.1,178.11,9,0,1,January
+B-2026-0198,2026-01-11,Q1 2026,Line A,Night,Smartphone X2,Apex Components,Battery Cell,1000,986,14,1.4,Battery Fault,Minor,3006.88,191.81,16,0,1,January
+B-2026-0313,2026-01-11,Q1 2026,Line A,Morning,Smartphone X2,Vertex Materials,Charging Port,1000,986,14,1.4,PCB Failure,Minor,3006.88,191.81,14,0,1,January
+B-2026-0365,2026-01-11,Q1 2026,Line A,Morning,Wireless Earbuds,Vertex Materials,Battery Cell,1000,982,18,1.8,Battery Fault,Major,3865.99,246.62,11,1,1,January
+B-2026-0418,2026-01-11,Q1 2026,Line A,Morning,Smartwatch S2,Nova Electronics,Charging Port,1000,985,15,1.5,Battery Fault,Major,3221.66,205.51,10,1,1,January
+B-2026-0018,2026-01-12,Q1 2026,Line A,Morning,Smartphone X1,Orion Plastics,Back Cover,1000,987,13,1.3,Camera Misalignment,Minor,2792.1,178.11,11,0,1,January
+B-2026-0074,2026-01-12,Q1 2026,Line D,Night,Smartwatch S2,Nova Electronics,Back Cover,1000,976,24,2.4,Camera Misalignment,Minor,5154.65,328.82,19,1,1,January
+B-2026-0157,2026-01-12,Q1 2026,Line D,Evening,Smartphone Lite,Vertex Materials,Display Module,1000,988,12,1.2,Display Defect,Minor,2577.33,164.41,13,0,1,January
+B-2026-0221,2026-01-12,Q1 2026,Line C,Night,Smartphone X2,Prime Circuits,Battery Cell,1000,980,20,2.0,Battery Fault,Major,4295.54,274.02,6,1,1,January
+B-2026-0386,2026-01-12,Q1 2026,Line C,Night,Smartphone X2,Apex Components,Display Module,1000,981,19,1.9,Display Defect,Minor,4080.77,260.32,5,1,1,January
+B-2026-0414,2026-01-12,Q1 2026,Line D,Evening,Smartphone X2,Orion Plastics,PCB,1000,973,27,2.7,Battery Fault,Major,5798.98,369.93,19,1,1,January
+B-2026-0434,2026-01-12,Q1 2026,Line C,Night,Smartphone X1,Prime Circuits,Display Module,1000,980,20,2.0,Display Defect,Major,4295.54,274.02,17,1,1,January
+B-2026-0436,2026-01-12,Q1 2026,Line B,Morning,Smartphone X2,Orion Plastics,Battery Cell,1000,987,13,1.3,Cosmetic Damage,Major,2792.1,178.11,13,0,1,January
+B-2026-0443,2026-01-12,Q1 2026,Line D,Night,Wireless Earbuds,Apex Components,Charging Port,1000,984,16,1.6,Cosmetic Damage,Major,3436.43,219.22,23,1,1,January
+B-2026-0100,2026-01-13,Q1 2026,Line D,Morning,Wireless Earbuds,Apex Components,PCB,1000,985,15,1.5,PCB Failure,Minor,3221.66,205.51,13,1,1,January
+B-2026-0118,2026-01-13,Q1 2026,Line D,Morning,Wireless Earbuds,Nova Electronics,Camera Module,1000,989,11,1.1,Display Defect,Minor,2362.55,150.71,10,0,1,January
+B-2026-0241,2026-01-13,Q1 2026,Line C,Night,Smartphone X2,Vertex Materials,PCB,1000,984,16,1.6,Cosmetic Damage,Minor,3436.43,219.22,13,1,1,January
+B-2026-0306,2026-01-13,Q1 2026,Line C,Night,Smartphone X1,Orion Plastics,PCB,1000,976,24,2.4,Battery Fault,Minor,5154.65,328.82,18,1,1,January
+B-2026-0329,2026-01-13,Q1 2026,Line D,Morning,Smartphone X1,Orion Plastics,Back Cover,1000,981,19,1.9,Charging Failure,Minor,4080.77,260.32,16,1,1,January
+B-2026-0408,2026-01-13,Q1 2026,Line A,Night,Smartphone X2,Vertex Materials,Display Module,1000,969,31,3.1,Camera Misalignment,Major,6658.09,424.73,10,1,1,January
+B-2026-0058,2026-01-14,Q1 2026,Line A,Morning,Wireless Earbuds,Apex Components,PCB,1000,980,20,2.0,Cosmetic Damage,Major,4295.54,274.02,12,1,1,January
+B-2026-0182,2026-01-14,Q1 2026,Line B,Night,Smartphone Lite,Vertex Materials,Camera Module,1000,981,19,1.9,Battery Fault,Minor,4080.77,260.32,8,1,1,January
+B-2026-0256,2026-01-14,Q1 2026,Line B,Morning,Smartwatch S2,Vertex Materials,Camera Module,1000,984,16,1.6,Camera Misalignment,Critical,3436.43,219.22,16,1,1,January
+B-2026-0273,2026-01-14,Q1 2026,Line C,Night,Smartwatch S2,Orion Plastics,Camera Module,1000,974,26,2.6,Camera Misalignment,Minor,5584.21,356.22,24,1,1,January
+B-2026-0357,2026-01-14,Q1 2026,Line C,Evening,Wireless Earbuds,Apex Components,PCB,1000,990,10,1.0,Cosmetic Damage,Major,2147.77,137.01,12,0,1,January
+B-2026-0390,2026-01-14,Q1 2026,Line B,Morning,Smartphone X2,Orion Plastics,Battery Cell,1000,982,18,1.8,Soldering Issue,Major,3865.99,246.62,13,1,1,January
+B-2026-0041,2026-01-15,Q1 2026,Line A,Morning,Smartphone Lite,Orion Plastics,Back Cover,1000,984,16,1.6,Display Defect,Major,3436.43,219.22,11,1,1,January
+B-2026-0083,2026-01-15,Q1 2026,Line C,Night,Wireless Earbuds,Vertex Materials,Display Module,1000,989,11,1.1,Battery Fault,Major,2362.55,150.71,8,0,1,January
+B-2026-0178,2026-01-15,Q1 2026,Line D,Night,Smartphone X2,Prime Circuits,PCB,1000,986,14,1.4,Charging Failure,Major,3006.88,191.81,17,0,1,January
+B-2026-0187,2026-01-15,Q1 2026,Line C,Night,Wireless Earbuds,Orion Plastics,Battery Cell,1000,981,19,1.9,Battery Fault,Minor,4080.77,260.32,11,1,1,January
+B-2026-0287,2026-01-15,Q1 2026,Line D,Evening,Smartphone Lite,Orion Plastics,Back Cover,1000,974,26,2.6,PCB Failure,Minor,5584.21,356.22,26,1,1,January
+B-2026-0350,2026-01-15,Q1 2026,Line D,Evening,Smartphone Lite,Vertex Materials,PCB,1000,989,11,1.1,Display Defect,Major,2362.55,150.71,7,0,1,January
+B-2026-0168,2026-01-16,Q1 2026,Line C,Evening,Smartphone X2,Vertex Materials,Display Module,1000,987,13,1.3,Cosmetic Damage,Minor,2792.1,178.11,12,0,1,January
+B-2026-0230,2026-01-16,Q1 2026,Line A,Night,Smartphone X1,Orion Plastics,Charging Port,1000,987,13,1.3,Battery Fault,Minor,2792.1,178.11,12,0,1,January
+B-2026-0259,2026-01-16,Q1 2026,Line B,Night,Smartphone X2,Orion Plastics,Battery Cell,1000,984,16,1.6,Battery Fault,Major,3436.43,219.22,11,1,1,January
+B-2026-0262,2026-01-16,Q1 2026,Line B,Night,Smartphone Lite,Prime Circuits,Display Module,1000,987,13,1.3,PCB Failure,Critical,2792.1,178.11,7,0,1,January
+B-2026-0411,2026-01-16,Q1 2026,Line A,Night,Smartphone Lite,Vertex Materials,Camera Module,1000,988,12,1.2,Charging Failure,Major,2577.33,164.41,14,0,1,January
+B-2026-0023,2026-01-17,Q1 2026,Line B,Evening,Wireless Earbuds,Orion Plastics,Camera Module,1000,987,13,1.3,Soldering Issue,Critical,2792.1,178.11,12,0,1,January
+B-2026-0251,2026-01-17,Q1 2026,Line B,Morning,Smartwatch S2,Apex Components,Display Module,1000,983,17,1.7,Cosmetic Damage,Major,3651.21,232.92,9,1,1,January
+B-2026-0253,2026-01-17,Q1 2026,Line C,Night,Smartphone Lite,Orion Plastics,PCB,1000,979,21,2.1,Battery Fault,Minor,4510.32,287.72,16,1,1,January
+B-2026-0349,2026-01-17,Q1 2026,Line D,Evening,Smartphone X1,Vertex Materials,PCB,1000,978,22,2.2,Display Defect,Minor,4725.1,301.42,20,1,1,January
+B-2026-0392,2026-01-17,Q1 2026,Line C,Evening,Smartphone X2,Apex Components,Back Cover,1000,984,16,1.6,Soldering Issue,Critical,3436.43,219.22,10,1,1,January
+B-2026-0052,2026-01-18,Q1 2026,Line B,Morning,Smartphone X2,Vertex Materials,PCB,1000,971,29,2.9,Soldering Issue,Minor,6228.54,397.33,18,1,1,January
+B-2026-0072,2026-01-18,Q1 2026,Line D,Morning,Smartphone X2,Nova Electronics,Charging Port,1000,987,13,1.3,Cosmetic Damage,Minor,2792.1,178.11,12,0,1,January
+B-2026-0102,2026-01-18,Q1 2026,Line D,Evening,Smartphone X2,Vertex Materials,Back Cover,1000,979,21,2.1,Soldering Issue,Minor,4510.32,287.72,17,1,1,January
+B-2026-0398,2026-01-18,Q1 2026,Line D,Evening,Smartwatch S2,Orion Plastics,PCB,1000,980,20,2.0,Soldering Issue,Critical,4295.54,274.02,21,1,1,January
+B-2026-0426,2026-01-18,Q1 2026,Line B,Morning,Smartphone X1,Apex Components,Charging Port,1000,990,10,1.0,PCB Failure,Critical,2147.77,137.01,16,0,1,January
+B-2026-0009,2026-01-19,Q1 2026,Line C,Evening,Smartphone X1,Prime Circuits,PCB,1000,986,14,1.4,Display Defect,Minor,3006.88,191.81,6,0,1,January
+B-2026-0224,2026-01-19,Q1 2026,Line A,Morning,Smartphone X2,Vertex Materials,Back Cover,1000,981,19,1.9,PCB Failure,Minor,4080.77,260.32,12,1,1,January
+B-2026-0339,2026-01-19,Q1 2026,Line C,Night,Smartphone X1,Nova Electronics,Display Module,1000,985,15,1.5,Display Defect,Major,3221.66,205.51,12,1,1,January
+B-2026-0142,2026-01-20,Q1 2026,Line D,Night,Smartphone X2,Apex Components,Display Module,1000,989,11,1.1,Soldering Issue,Major,2362.55,150.71,15,0,1,January
+B-2026-0032,2026-01-21,Q1 2026,Line D,Night,Smartwatch S2,Apex Components,Display Module,1000,970,30,3.0,Display Defect,Minor,6443.31,411.03,15,1,1,January
+B-2026-0078,2026-01-21,Q1 2026,Line C,Morning,Wireless Earbuds,Orion Plastics,Display Module,1000,980,20,2.0,Display Defect,Major,4295.54,274.02,11,1,1,January
+B-2026-0326,2026-01-21,Q1 2026,Line B,Morning,Smartphone X1,Orion Plastics,Charging Port,1000,985,15,1.5,Display Defect,Major,3221.66,205.51,13,1,1,January
+B-2026-0363,2026-01-21,Q1 2026,Line B,Evening,Smartphone X1,Vertex Materials,Camera Module,1000,982,18,1.8,Display Defect,Minor,3865.99,246.62,12,1,1,January
+B-2026-0412,2026-01-21,Q1 2026,Line C,Night,Smartphone X1,Prime Circuits,Charging Port,1000,990,10,1.0,Camera Misalignment,Minor,2147.77,137.01,7,0,1,January
+B-2026-0097,2026-01-22,Q1 2026,Line B,Evening,Wireless Earbuds,Nova Electronics,PCB,1000,978,22,2.2,Soldering Issue,Critical,4725.1,301.42,17,1,1,January
+B-2026-0148,2026-01-22,Q1 2026,Line B,Morning,Wireless Earbuds,Nova Electronics,Display Module,1000,987,13,1.3,Display Defect,Minor,2792.1,178.11,12,0,1,January
+B-2026-0189,2026-01-22,Q1 2026,Line D,Evening,Smartphone X2,Apex Components,Display Module,1000,987,13,1.3,Soldering Issue,Minor,2792.1,178.11,5,0,1,January
+B-2026-0315,2026-01-22,Q1 2026,Line D,Night,Smartphone X1,Orion Plastics,Charging Port,1000,985,15,1.5,Battery Fault,Minor,3221.66,205.51,12,1,1,January
+B-2026-0327,2026-01-22,Q1 2026,Line A,Evening,Wireless Earbuds,Prime Circuits,PCB,1000,971,29,2.9,Camera Misalignment,Critical,6228.54,397.33,19,1,1,January
+B-2026-0384,2026-01-22,Q1 2026,Line C,Evening,Smartwatch S2,Nova Electronics,Display Module,1000,983,17,1.7,Charging Failure,Major,3651.21,232.92,18,1,1,January
+B-2026-0119,2026-01-23,Q1 2026,Line C,Morning,Smartphone X2,Apex Components,Battery Cell,1000,990,10,1.0,PCB Failure,Minor,2147.77,137.01,12,0,1,January
+B-2026-0206,2026-01-24,Q1 2026,Line D,Evening,Smartphone X2,Prime Circuits,PCB,1000,986,14,1.4,Battery Fault,Major,3006.88,191.81,15,0,1,January
+B-2026-0209,2026-01-24,Q1 2026,Line D,Evening,Smartphone X1,Orion Plastics,Battery Cell,1000,984,16,1.6,Soldering Issue,Minor,3436.43,219.22,13,1,1,January
+B-2026-0211,2026-01-24,Q1 2026,Line A,Morning,Smartphone X1,Orion Plastics,Charging Port,1000,980,20,2.0,Camera Misalignment,Minor,4295.54,274.02,14,1,1,January
+B-2026-0346,2026-01-24,Q1 2026,Line B,Night,Wireless Earbuds,Orion Plastics,Camera Module,1000,982,18,1.8,Soldering Issue,Minor,3865.99,246.62,13,1,1,January
+B-2026-0380,2026-01-24,Q1 2026,Line D,Morning,Smartwatch S2,Orion Plastics,PCB,1000,979,21,2.1,Camera Misalignment,Major,4510.32,287.72,18,1,1,January
+B-2026-0039,2026-01-25,Q1 2026,Line A,Night,Smartphone Lite,Apex Components,Battery Cell,1000,981,19,1.9,Battery Fault,Minor,4080.77,260.32,14,1,1,January
+B-2026-0111,2026-01-25,Q1 2026,Line C,Morning,Smartwatch S2,Apex Components,Battery Cell,1000,975,25,2.5,Battery Fault,Major,5369.43,342.52,12,1,1,January
+B-2026-0143,2026-01-25,Q1 2026,Line C,Evening,Smartphone Lite,Orion Plastics,PCB,1000,978,22,2.2,Soldering Issue,Minor,4725.1,301.42,28,1,1,January
+B-2026-0216,2026-01-25,Q1 2026,Line D,Morning,Smartphone X1,Apex Components,PCB,1000,985,15,1.5,Charging Failure,Minor,3221.66,205.51,10,1,1,January
+B-2026-0281,2026-01-25,Q1 2026,Line D,Night,Smartphone Lite,Nova Electronics,Display Module,1000,983,17,1.7,Display Defect,Major,3651.21,232.92,9,1,1,January
+B-2026-0292,2026-01-25,Q1 2026,Line B,Night,Smartphone X2,Vertex Materials,Camera Module,1000,981,19,1.9,Battery Fault,Major,4080.77,260.32,11,1,1,January
+B-2026-0096,2026-01-26,Q1 2026,Line D,Morning,Wireless Earbuds,Apex Components,Battery Cell,1000,973,27,2.7,Battery Fault,Minor,5798.98,369.93,20,1,1,January
+B-2026-0152,2026-01-26,Q1 2026,Line D,Evening,Smartwatch S2,Apex Components,Back Cover,1000,986,14,1.4,Charging Failure,Major,3006.88,191.81,15,0,1,January
+B-2026-0299,2026-01-26,Q1 2026,Line C,Night,Smartphone X1,Nova Electronics,Display Module,1000,988,12,1.2,Display Defect,Minor,2577.33,164.41,11,0,1,January
+B-2026-0314,2026-01-26,Q1 2026,Line A,Morning,Smartphone X1,Orion Plastics,Back Cover,1000,980,20,2.0,Camera Misalignment,Major,4295.54,274.02,12,1,1,January
+B-2026-0399,2026-01-26,Q1 2026,Line B,Night,Smartphone Lite,Prime Circuits,Display Module,1000,982,18,1.8,Cosmetic Damage,Minor,3865.99,246.62,14,1,1,January
+B-2026-0413,2026-01-26,Q1 2026,Line C,Night,Smartphone Lite,Prime Circuits,Display Module,1000,972,28,2.8,Camera Misalignment,Critical,6013.76,383.63,11,1,1,January
+B-2026-0450,2026-01-26,Q1 2026,Line C,Evening,Wireless Earbuds,Apex Components,Battery Cell,1000,961,39,3.9,Soldering Issue,Minor,8376.31,534.34,23,1,1,January
+B-2026-0154,2026-01-27,Q1 2026,Line B,Night,Smartphone Lite,Orion Plastics,Charging Port,1000,983,17,1.7,Camera Misalignment,Major,3651.21,232.92,20,1,1,January
+B-2026-0263,2026-01-27,Q1 2026,Line A,Morning,Smartphone Lite,Nova Electronics,Battery Cell,1000,985,15,1.5,Battery Fault,Major,3221.66,205.51,14,1,1,January
+B-2026-0271,2026-01-27,Q1 2026,Line C,Morning,Wireless Earbuds,Apex Components,Camera Module,1000,984,16,1.6,Soldering Issue,Major,3436.43,219.22,14,1,1,January
+B-2026-0342,2026-01-27,Q1 2026,Line D,Evening,Wireless Earbuds,Vertex Materials,PCB,1000,984,16,1.6,Display Defect,Minor,3436.43,219.22,17,1,1,January
+B-2026-0353,2026-01-27,Q1 2026,Line C,Morning,Smartphone Lite,Orion Plastics,Camera Module,1000,982,18,1.8,Display Defect,Minor,3865.99,246.62,17,1,1,January
+B-2026-0419,2026-01-27,Q1 2026,Line A,Morning,Smartwatch S2,Apex Components,Charging Port,1000,985,15,1.5,Cosmetic Damage,Critical,3221.66,205.51,1,1,1,January
+B-2026-0136,2026-01-28,Q1 2026,Line D,Morning,Smartphone X1,Apex Components,PCB,1000,979,21,2.1,Soldering Issue,Minor,4510.32,287.72,9,1,1,January
+B-2026-0190,2026-01-28,Q1 2026,Line A,Morning,Smartphone X2,Apex Components,Display Module,1000,983,17,1.7,Display Defect,Minor,3651.21,232.92,20,1,1,January
+B-2026-0226,2026-01-28,Q1 2026,Line A,Evening,Wireless Earbuds,Prime Circuits,Charging Port,1000,987,13,1.3,Camera Misalignment,Minor,2792.1,178.11,7,0,1,January
+B-2026-0239,2026-01-28,Q1 2026,Line B,Night,Smartphone X1,Apex Components,Camera Module,1000,989,11,1.1,Battery Fault,Major,2362.55,150.71,6,0,1,January
+B-2026-0307,2026-01-28,Q1 2026,Line C,Night,Smartphone X1,Prime Circuits,Display Module,1000,980,20,2.0,Display Defect,Major,4295.54,274.02,22,1,1,January
+B-2026-0333,2026-01-28,Q1 2026,Line C,Morning,Smartphone Lite,Vertex Materials,Battery Cell,1000,985,15,1.5,Display Defect,Critical,3221.66,205.51,17,1,1,January
+B-2026-0400,2026-01-28,Q1 2026,Line D,Night,Smartphone Lite,Prime Circuits,Charging Port,1000,985,15,1.5,PCB Failure,Minor,3221.66,205.51,19,1,1,January
+B-2026-0442,2026-01-28,Q1 2026,Line D,Morning,Smartphone X2,Apex Components,Charging Port,1000,985,15,1.5,Camera Misalignment,Minor,3221.66,205.51,13,1,1,January
+B-2026-0088,2026-01-29,Q1 2026,Line A,Morning,Smartwatch S2,Vertex Materials,PCB,1000,981,19,1.9,Soldering Issue,Major,4080.77,260.32,10,1,1,January
+B-2026-0167,2026-01-29,Q1 2026,Line A,Night,Smartphone Lite,Prime Circuits,Display Module,1000,982,18,1.8,Display Defect,Minor,3865.99,246.62,21,1,1,January
+B-2026-0309,2026-01-29,Q1 2026,Line C,Evening,Wireless Earbuds,Apex Components,Display Module,1000,972,28,2.8,Battery Fault,Minor,6013.76,383.63,16,1,1,January
+B-2026-0321,2026-01-29,Q1 2026,Line B,Evening,Wireless Earbuds,Vertex Materials,Display Module,1000,979,21,2.1,Display Defect,Major,4510.32,287.72,12,1,1,January
+B-2026-0338,2026-01-29,Q1 2026,Line D,Evening,Smartwatch S2,Apex Components,Display Module,1000,985,15,1.5,Cosmetic Damage,Major,3221.66,205.51,19,1,1,January
+B-2026-0368,2026-01-29,Q1 2026,Line B,Evening,Smartwatch S2,Prime Circuits,Back Cover,1000,990,10,1.0,Soldering Issue,Minor,2147.77,137.01,5,0,1,January
+B-2026-0403,2026-01-29,Q1 2026,Line A,Evening,Wireless Earbuds,Vertex Materials,Display Module,1000,989,11,1.1,Battery Fault,Minor,2362.55,150.71,19,0,1,January
+B-2026-0447,2026-01-29,Q1 2026,Line C,Morning,Smartphone X2,Vertex Materials,Back Cover,1000,983,17,1.7,Display Defect,Minor,3651.21,232.92,10,1,1,January
+B-2026-0066,2026-01-30,Q1 2026,Line D,Morning,Wireless Earbuds,Vertex Materials,Camera Module,1000,978,22,2.2,Charging Failure,Minor,4725.1,301.42,22,1,1,January
+B-2026-0077,2026-01-30,Q1 2026,Line A,Morning,Smartwatch S2,Vertex Materials,Display Module,1000,985,15,1.5,Display Defect,Major,3221.66,205.51,7,1,1,January
+B-2026-0254,2026-01-30,Q1 2026,Line C,Evening,Smartphone X1,Prime Circuits,Display Module,1000,981,19,1.9,PCB Failure,Minor,4080.77,260.32,18,1,1,January
+B-2026-0294,2026-01-30,Q1 2026,Line A,Evening,Smartwatch S2,Orion Plastics,PCB,1000,987,13,1.3,Camera Misalignment,Major,2792.1,178.11,15,0,1,January
+B-2026-0169,2026-01-31,Q1 2026,Line C,Evening,Smartphone X2,Nova Electronics,Charging Port,1000,980,20,2.0,Cosmetic Damage,Minor,4295.54,274.02,6,1,1,January
+B-2026-0197,2026-01-31,Q1 2026,Line A,Morning,Smartphone X2,Vertex Materials,Back Cover,1000,985,15,1.5,Battery Fault,Minor,3221.66,205.51,9,1,1,January
+B-2026-0199,2026-01-31,Q1 2026,Line A,Morning,Smartphone X2,Prime Circuits,Charging Port,1000,982,18,1.8,Soldering Issue,Minor,3865.99,246.62,18,1,1,January
+B-2026-0371,2026-01-31,Q1 2026,Line B,Morning,Smartphone Lite,Prime Circuits,Display Module,1000,975,25,2.5,PCB Failure,Minor,5369.43,342.52,20,1,1,January
+B-2026-0044,2026-02-01,Q1 2026,Line A,Evening,Smartphone X1,Orion Plastics,Battery Cell,1000,976,24,2.4,PCB Failure,Minor,5154.65,328.82,11,1,2,February
+B-2026-0139,2026-02-01,Q1 2026,Line A,Evening,Smartphone X2,Orion Plastics,Camera Module,1000,986,14,1.4,Soldering Issue,Major,3006.88,191.81,9,0,2,February
+B-2026-0268,2026-02-01,Q1 2026,Line C,Morning,Smartphone X2,Apex Components,Battery Cell,1000,982,18,1.8,Cosmetic Damage,Minor,3865.99,246.62,21,1,2,February
+B-2026-0053,2026-02-02,Q1 2026,Line C,Morning,Smartphone X1,Nova Electronics,Back Cover,1000,971,29,2.9,Battery Fault,Minor,6228.54,397.33,16,1,2,February
+B-2026-0063,2026-02-02,Q1 2026,Line B,Morning,Smartphone X1,Orion Plastics,Back Cover,1000,980,20,2.0,Display Defect,Minor,4295.54,274.02,16,1,2,February
+B-2026-0194,2026-02-02,Q1 2026,Line A,Morning,Smartphone X1,Prime Circuits,Display Module,1000,973,27,2.7,Battery Fault,Major,5798.98,369.93,13,1,2,February
+B-2026-0201,2026-02-02,Q1 2026,Line D,Night,Smartwatch S2,Orion Plastics,Camera Module,1000,983,17,1.7,Display Defect,Major,3651.21,232.92,17,1,2,February
+B-2026-0301,2026-02-02,Q1 2026,Line B,Evening,Smartphone X1,Nova Electronics,Back Cover,1000,978,22,2.2,PCB Failure,Minor,4725.1,301.42,17,1,2,February
+B-2026-0022,2026-02-03,Q1 2026,Line C,Night,Smartphone X2,Prime Circuits,Display Module,1000,973,27,2.7,Camera Misalignment,Major,5798.98,369.93,21,1,2,February
+B-2026-0068,2026-02-03,Q1 2026,Line D,Night,Smartphone Lite,Orion Plastics,Back Cover,1000,983,17,1.7,Charging Failure,Major,3651.21,232.92,15,1,2,February
+B-2026-0332,2026-02-03,Q1 2026,Line B,Night,Wireless Earbuds,Nova Electronics,Back Cover,1000,989,11,1.1,Soldering Issue,Minor,2362.55,150.71,10,0,2,February
+B-2026-0374,2026-02-03,Q1 2026,Line D,Night,Smartphone Lite,Nova Electronics,Camera Module,1000,987,13,1.3,Camera Misalignment,Major,2792.1,178.11,6,0,2,February
+B-2026-0393,2026-02-03,Q1 2026,Line B,Evening,Smartphone X1,Orion Plastics,PCB,1000,980,20,2.0,Battery Fault,Major,4295.54,274.02,19,1,2,February
+B-2026-0094,2026-02-04,Q1 2026,Line B,Morning,Smartphone X1,Prime Circuits,Camera Module,1000,973,27,2.7,Charging Failure,Minor,5798.98,369.93,20,1,2,February
+B-2026-0188,2026-02-04,Q1 2026,Line A,Night,Smartwatch S2,Vertex Materials,Back Cover,1000,985,15,1.5,Camera Misalignment,Critical,3221.66,205.51,20,1,2,February
+B-2026-0379,2026-02-04,Q1 2026,Line C,Morning,Smartphone Lite,Vertex Materials,Display Module,1000,977,23,2.3,Display Defect,Major,4939.87,315.12,18,1,2,February
+B-2026-0440,2026-02-05,Q1 2026,Line B,Night,Smartphone Lite,Prime Circuits,Camera Module,1000,967,33,3.3,Battery Fault,Minor,7087.65,452.13,11,1,2,February
+B-2026-0027,2026-02-06,Q1 2026,Line D,Morning,Smartphone X1,Orion Plastics,Charging Port,1000,987,13,1.3,Battery Fault,Major,2792.1,178.11,7,0,2,February
+B-2026-0065,2026-02-06,Q1 2026,Line A,Evening,Smartwatch S2,Prime Circuits,Charging Port,1000,982,18,1.8,Charging Failure,Minor,3865.99,246.62,21,1,2,February
+B-2026-0144,2026-02-06,Q1 2026,Line B,Evening,Smartphone Lite,Vertex Materials,Charging Port,1000,979,21,2.1,Soldering Issue,Critical,4510.32,287.72,12,1,2,February
+B-2026-0163,2026-02-06,Q1 2026,Line D,Night,Smartphone X2,Nova Electronics,Charging Port,1000,986,14,1.4,PCB Failure,Major,3006.88,191.81,22,0,2,February
+B-2026-0164,2026-02-06,Q1 2026,Line A,Evening,Smartphone Lite,Vertex Materials,Battery Cell,1000,984,16,1.6,Battery Fault,Minor,3436.43,219.22,20,1,2,February
+B-2026-0373,2026-02-06,Q1 2026,Line C,Night,Smartwatch S2,Prime Circuits,Display Module,1000,988,12,1.2,Display Defect,Minor,2577.33,164.41,12,0,2,February
+B-2026-0165,2026-02-07,Q1 2026,Line D,Evening,Smartphone X1,Vertex Materials,Back Cover,1000,982,18,1.8,Battery Fault,Major,3865.99,246.62,14,1,2,February
+B-2026-0248,2026-02-07,Q1 2026,Line A,Evening,Smartphone Lite,Vertex Materials,Display Module,1000,978,22,2.2,Cosmetic Damage,Minor,4725.1,301.42,15,1,2,February
+B-2026-0275,2026-02-07,Q1 2026,Line C,Morning,Smartwatch S2,Nova Electronics,PCB,1000,980,20,2.0,Display Defect,Minor,4295.54,274.02,14,1,2,February
+B-2026-0425,2026-02-07,Q1 2026,Line A,Morning,Smartphone X2,Nova Electronics,Camera Module,1000,986,14,1.4,Soldering Issue,Minor,3006.88,191.81,11,0,2,February
+B-2026-0005,2026-02-08,Q1 2026,Line A,Morning,Smartphone X2,Orion Plastics,Back Cover,1000,986,14,1.4,Battery Fault,Minor,3006.88,191.81,16,0,2,February
+B-2026-0238,2026-02-08,Q1 2026,Line D,Night,Smartphone X2,Prime Circuits,Battery Cell,1000,984,16,1.6,Camera Misalignment,Minor,3436.43,219.22,16,1,2,February
+B-2026-0004,2026-02-09,Q1 2026,Line C,Morning,Smartphone Lite,Prime Circuits,Battery Cell,1000,986,14,1.4,Battery Fault,Major,3006.88,191.81,13,0,2,February
+B-2026-0030,2026-02-09,Q1 2026,Line A,Morning,Wireless Earbuds,Vertex Materials,Back Cover,1000,977,23,2.3,Cosmetic Damage,Minor,4939.87,315.12,15,1,2,February
+B-2026-0082,2026-02-09,Q1 2026,Line B,Morning,Smartphone X2,Prime Circuits,Battery Cell,1000,979,21,2.1,PCB Failure,Minor,4510.32,287.72,23,1,2,February
+B-2026-0091,2026-02-09,Q1 2026,Line B,Morning,Smartphone Lite,Vertex Materials,PCB,1000,980,20,2.0,Soldering Issue,Major,4295.54,274.02,20,1,2,February
+B-2026-0121,2026-02-09,Q1 2026,Line D,Morning,Smartphone X1,Nova Electronics,Charging Port,1000,982,18,1.8,Battery Fault,Major,3865.99,246.62,21,1,2,February
+B-2026-0140,2026-02-09,Q1 2026,Line C,Morning,Smartphone X1,Vertex Materials,Battery Cell,1000,979,21,2.1,Soldering Issue,Major,4510.32,287.72,15,1,2,February
+B-2026-0155,2026-02-09,Q1 2026,Line C,Morning,Smartphone X2,Vertex Materials,PCB,1000,976,24,2.4,Soldering Issue,Minor,5154.65,328.82,37,1,2,February
+B-2026-0285,2026-02-09,Q1 2026,Line A,Evening,Smartwatch S2,Prime Circuits,Display Module,1000,985,15,1.5,Soldering Issue,Critical,3221.66,205.51,10,1,2,February
+B-2026-0298,2026-02-09,Q1 2026,Line A,Morning,Smartwatch S2,Vertex Materials,Camera Module,1000,985,15,1.5,Cosmetic Damage,Minor,3221.66,205.51,12,1,2,February
+B-2026-0354,2026-02-09,Q1 2026,Line D,Night,Smartphone X2,Vertex Materials,Battery Cell,1000,995,5,0.5,Soldering Issue,Minor,1073.89,68.5,9,0,2,February
+B-2026-0407,2026-02-09,Q1 2026,Line D,Night,Smartwatch S2,Apex Components,Charging Port,1000,986,14,1.4,Soldering Issue,Minor,3006.88,191.81,10,0,2,February
+B-2026-0435,2026-02-09,Q1 2026,Line B,Morning,Smartphone X2,Orion Plastics,Charging Port,1000,983,17,1.7,PCB Failure,Minor,3651.21,232.92,12,1,2,February
+B-2026-0020,2026-02-10,Q1 2026,Line C,Night,Smartphone X2,Vertex Materials,Display Module,1000,964,36,3.6,Display Defect,Minor,7731.98,493.23,20,1,2,February
+B-2026-0031,2026-02-10,Q1 2026,Line C,Evening,Smartphone X1,Apex Components,Battery Cell,1000,975,25,2.5,Soldering Issue,Critical,5369.43,342.52,20,1,2,February
+B-2026-0047,2026-02-10,Q1 2026,Line A,Evening,Smartwatch S2,Prime Circuits,Charging Port,1000,980,20,2.0,Charging Failure,Minor,4295.54,274.02,11,1,2,February
+B-2026-0186,2026-02-10,Q1 2026,Line C,Night,Wireless Earbuds,Nova Electronics,PCB,1000,977,23,2.3,Soldering Issue,Major,4939.87,315.12,13,1,2,February
+B-2026-0214,2026-02-10,Q1 2026,Line C,Morning,Smartphone X1,Orion Plastics,Battery Cell,1000,987,13,1.3,Cosmetic Damage,Minor,2792.1,178.11,15,0,2,February
+B-2026-0219,2026-02-10,Q1 2026,Line A,Morning,Smartphone X1,Vertex Materials,Battery Cell,1000,985,15,1.5,Camera Misalignment,Minor,3221.66,205.51,8,1,2,February
+B-2026-0267,2026-02-10,Q1 2026,Line C,Night,Smartphone X1,Orion Plastics,Battery Cell,1000,983,17,1.7,Soldering Issue,Minor,3651.21,232.92,10,1,2,February
+B-2026-0073,2026-02-11,Q1 2026,Line D,Evening,Smartphone X1,Prime Circuits,PCB,1000,987,13,1.3,Battery Fault,Critical,2792.1,178.11,4,0,2,February
+B-2026-0114,2026-02-11,Q1 2026,Line A,Night,Smartphone X1,Apex Components,Battery Cell,1000,985,15,1.5,Soldering Issue,Minor,3221.66,205.51,15,1,2,February
+B-2026-0176,2026-02-11,Q1 2026,Line B,Morning,Smartphone X2,Nova Electronics,Camera Module,1000,983,17,1.7,Cosmetic Damage,Minor,3651.21,232.92,11,1,2,February
+B-2026-0205,2026-02-11,Q1 2026,Line D,Evening,Smartphone X2,Apex Components,Battery Cell,1000,979,21,2.1,PCB Failure,Minor,4510.32,287.72,21,1,2,February
+B-2026-0222,2026-02-11,Q1 2026,Line D,Morning,Smartphone X1,Vertex Materials,Display Module,1000,980,20,2.0,Display Defect,Minor,4295.54,274.02,15,1,2,February
+B-2026-0231,2026-02-11,Q1 2026,Line A,Evening,Smartphone X1,Apex Components,PCB,1000,981,19,1.9,Camera Misalignment,Major,4080.77,260.32,9,1,2,February
+B-2026-0335,2026-02-11,Q1 2026,Line C,Evening,Smartwatch S2,Nova Electronics,PCB,1000,981,19,1.9,Charging Failure,Major,4080.77,260.32,17,1,2,February
+B-2026-0054,2026-02-12,Q1 2026,Line D,Evening,Smartphone X2,Nova Electronics,Charging Port,1000,987,13,1.3,PCB Failure,Major,2792.1,178.11,13,0,2,February
+B-2026-0070,2026-02-12,Q1 2026,Line D,Evening,Smartphone X2,Orion Plastics,Camera Module,1000,991,9,0.9,Cosmetic Damage,Minor,1932.99,123.31,12,0,2,February
+B-2026-0076,2026-02-12,Q1 2026,Line D,Morning,Smartphone X1,Vertex Materials,Display Module,1000,982,18,1.8,Display Defect,Minor,3865.99,246.62,15,1,2,February
+B-2026-0109,2026-02-12,Q1 2026,Line D,Evening,Smartphone X2,Prime Circuits,PCB,1000,985,15,1.5,Display Defect,Minor,3221.66,205.51,15,1,2,February
+B-2026-0124,2026-02-12,Q1 2026,Line C,Night,Smartphone X2,Orion Plastics,Charging Port,1000,977,23,2.3,Camera Misalignment,Minor,4939.87,315.12,14,1,2,February
+B-2026-0277,2026-02-12,Q1 2026,Line D,Morning,Wireless Earbuds,Apex Components,Display Module,1000,978,22,2.2,Soldering Issue,Minor,4725.1,301.42,11,1,2,February
+B-2026-0290,2026-02-12,Q1 2026,Line B,Night,Smartphone Lite,Apex Components,Display Module,1000,987,13,1.3,Charging Failure,Major,2792.1,178.11,15,0,2,February
+B-2026-0367,2026-02-12,Q1 2026,Line B,Evening,Smartphone X2,Orion Plastics,Back Cover,1000,986,14,1.4,Battery Fault,Minor,3006.88,191.81,15,0,2,February
+B-2026-0276,2026-02-13,Q1 2026,Line C,Evening,Smartphone Lite,Vertex Materials,Display Module,1000,986,14,1.4,Display Defect,Major,3006.88,191.81,16,0,2,February
+B-2026-0282,2026-02-13,Q1 2026,Line B,Night,Smartphone Lite,Orion Plastics,Charging Port,1000,983,17,1.7,Camera Misalignment,Major,3651.21,232.92,18,1,2,February
+B-2026-0444,2026-02-13,Q1 2026,Line B,Morning,Smartphone X2,Vertex Materials,PCB,1000,984,16,1.6,Battery Fault,Major,3436.43,219.22,4,1,2,February
+B-2026-0055,2026-02-14,Q1 2026,Line D,Evening,Smartphone X2,Nova Electronics,Charging Port,1000,981,19,1.9,Battery Fault,Minor,4080.77,260.32,12,1,2,February
+B-2026-0183,2026-02-14,Q1 2026,Line D,Night,Smartphone X2,Prime Circuits,Display Module,1000,989,11,1.1,Soldering Issue,Major,2362.55,150.71,16,0,2,February
+B-2026-0185,2026-02-14,Q1 2026,Line D,Evening,Smartwatch S2,Orion Plastics,Charging Port,1000,981,19,1.9,Display Defect,Minor,4080.77,260.32,19,1,2,February
+B-2026-0203,2026-02-14,Q1 2026,Line D,Morning,Smartphone X1,Vertex Materials,Battery Cell,1000,987,13,1.3,Battery Fault,Major,2792.1,178.11,20,0,2,February
+B-2026-0235,2026-02-14,Q1 2026,Line C,Morning,Smartphone X1,Apex Components,Camera Module,1000,983,17,1.7,Camera Misalignment,Major,3651.21,232.92,10,1,2,February
+B-2026-0252,2026-02-14,Q1 2026,Line B,Morning,Smartphone X2,Prime Circuits,Display Module,1000,988,12,1.2,Camera Misalignment,Minor,2577.33,164.41,16,0,2,February
+B-2026-0284,2026-02-14,Q1 2026,Line C,Evening,Smartphone X1,Orion Plastics,PCB,1000,979,21,2.1,Soldering Issue,Minor,4510.32,287.72,9,1,2,February
+B-2026-0405,2026-02-14,Q1 2026,Line D,Morning,Smartphone X2,Nova Electronics,Camera Module,1000,983,17,1.7,Charging Failure,Minor,3651.21,232.92,14,1,2,February
+B-2026-0021,2026-02-15,Q1 2026,Line D,Evening,Smartphone X2,Nova Electronics,Charging Port,1000,983,17,1.7,Display Defect,Minor,3651.21,232.92,16,1,2,February
+B-2026-0115,2026-02-15,Q1 2026,Line D,Evening,Smartwatch S2,Apex Components,PCB,1000,986,14,1.4,Soldering Issue,Major,3006.88,191.81,17,0,2,February
+B-2026-0159,2026-02-15,Q1 2026,Line B,Evening,Smartwatch S2,Prime Circuits,Battery Cell,1000,988,12,1.2,Battery Fault,Major,2577.33,164.41,9,0,2,February
+B-2026-0180,2026-02-15,Q1 2026,Line D,Morning,Smartphone X2,Orion Plastics,Battery Cell,1000,988,12,1.2,Battery Fault,Critical,2577.33,164.41,15,0,2,February
+B-2026-0406,2026-02-15,Q1 2026,Line D,Morning,Smartphone X2,Nova Electronics,Camera Module,1000,979,21,2.1,Display Defect,Major,4510.32,287.72,9,1,2,February
+B-2026-0420,2026-02-15,Q1 2026,Line C,Evening,Smartphone Lite,Vertex Materials,Back Cover,1000,976,24,2.4,Battery Fault,Major,5154.65,328.82,6,1,2,February
+B-2026-0445,2026-02-15,Q1 2026,Line B,Night,Smartphone X1,Vertex Materials,PCB,1000,976,24,2.4,Soldering Issue,Major,5154.65,328.82,16,1,2,February
+B-2026-0017,2026-02-16,Q1 2026,Line D,Night,Smartphone X1,Prime Circuits,Display Module,1000,979,21,2.1,Display Defect,Minor,4510.32,287.72,17,1,2,February
+B-2026-0296,2026-02-16,Q1 2026,Line D,Morning,Smartphone X2,Prime Circuits,Display Module,1000,981,19,1.9,Battery Fault,Minor,4080.77,260.32,16,1,2,February
+B-2026-0344,2026-02-16,Q1 2026,Line B,Morning,Smartphone Lite,Prime Circuits,Battery Cell,1000,984,16,1.6,Camera Misalignment,Minor,3436.43,219.22,16,1,2,February
+B-2026-0366,2026-02-16,Q1 2026,Line D,Morning,Smartphone Lite,Apex Components,Display Module,1000,979,21,2.1,Soldering Issue,Major,4510.32,287.72,18,1,2,February
+B-2026-0449,2026-02-16,Q1 2026,Line C,Morning,Wireless Earbuds,Orion Plastics,Display Module,1000,982,18,1.8,Soldering Issue,Major,3865.99,246.62,16,1,2,February
+B-2026-0011,2026-02-17,Q1 2026,Line D,Morning,Smartphone X1,Nova Electronics,Back Cover,1000,982,18,1.8,Charging Failure,Minor,3865.99,246.62,15,1,2,February
+B-2026-0351,2026-02-17,Q1 2026,Line C,Morning,Smartphone Lite,Vertex Materials,PCB,1000,984,16,1.6,Soldering Issue,Major,3436.43,219.22,17,1,2,February
+B-2026-0289,2026-02-18,Q1 2026,Line B,Morning,Smartphone Lite,Orion Plastics,Display Module,1000,979,21,2.1,Display Defect,Minor,4510.32,287.72,13,1,2,February
+B-2026-0305,2026-02-18,Q1 2026,Line B,Morning,Wireless Earbuds,Vertex Materials,PCB,1000,986,14,1.4,Camera Misalignment,Critical,3006.88,191.81,8,0,2,February
+B-2026-0029,2026-02-19,Q1 2026,Line B,Night,Smartphone X2,Apex Components,Camera Module,1000,979,21,2.1,Charging Failure,Minor,4510.32,287.72,11,1,2,February
+B-2026-0034,2026-02-19,Q1 2026,Line A,Evening,Smartphone X1,Vertex Materials,Battery Cell,1000,985,15,1.5,Soldering Issue,Major,3221.66,205.51,14,1,2,February
+B-2026-0057,2026-02-19,Q1 2026,Line A,Morning,Smartphone X2,Apex Components,Charging Port,1000,982,18,1.8,Camera Misalignment,Minor,3865.99,246.62,7,1,2,February
+B-2026-0132,2026-02-19,Q1 2026,Line D,Evening,Smartphone Lite,Prime Circuits,Display Module,1000,975,25,2.5,Display Defect,Minor,5369.43,342.52,20,1,2,February
+B-2026-0229,2026-02-19,Q1 2026,Line A,Evening,Smartphone X1,Nova Electronics,Back Cover,1000,988,12,1.2,Soldering Issue,Major,2577.33,164.41,18,0,2,February
+B-2026-0295,2026-02-19,Q1 2026,Line D,Morning,Smartphone X1,Orion Plastics,Back Cover,1000,984,16,1.6,Cosmetic Damage,Minor,3436.43,219.22,13,1,2,February
+B-2026-0308,2026-02-19,Q1 2026,Line B,Night,Smartphone Lite,Apex Components,Battery Cell,1000,981,19,1.9,Battery Fault,Minor,4080.77,260.32,15,1,2,February
+B-2026-0330,2026-02-19,Q1 2026,Line A,Evening,Smartphone Lite,Nova Electronics,Display Module,1000,980,20,2.0,Battery Fault,Major,4295.54,274.02,22,1,2,February
+B-2026-0331,2026-02-19,Q1 2026,Line A,Evening,Wireless Earbuds,Apex Components,PCB,1000,982,18,1.8,Soldering Issue,Minor,3865.99,246.62,8,1,2,February
+B-2026-0079,2026-02-20,Q1 2026,Line C,Evening,Wireless Earbuds,Prime Circuits,PCB,1000,976,24,2.4,Camera Misalignment,Critical,5154.65,328.82,22,1,2,February
+B-2026-0113,2026-02-20,Q1 2026,Line C,Morning,Smartphone X1,Vertex Materials,Back Cover,1000,989,11,1.1,Display Defect,Major,2362.55,150.71,17,0,2,February
+B-2026-0126,2026-02-20,Q1 2026,Line C,Night,Smartphone X2,Apex Components,Charging Port,1000,977,23,2.3,Charging Failure,Critical,4939.87,315.12,23,1,2,February
+B-2026-0131,2026-02-20,Q1 2026,Line C,Morning,Smartphone X1,Orion Plastics,PCB,1000,981,19,1.9,Cosmetic Damage,Major,4080.77,260.32,9,1,2,February
+B-2026-0134,2026-02-20,Q1 2026,Line C,Evening,Smartwatch S2,Vertex Materials,Charging Port,1000,984,16,1.6,Cosmetic Damage,Critical,3436.43,219.22,22,1,2,February
+B-2026-0158,2026-02-20,Q1 2026,Line D,Evening,Smartphone X2,Vertex Materials,Camera Module,1000,982,18,1.8,Cosmetic Damage,Minor,3865.99,246.62,8,1,2,February
+B-2026-0116,2026-02-21,Q1 2026,Line A,Morning,Smartphone Lite,Orion Plastics,Camera Module,1000,985,15,1.5,Soldering Issue,Major,3221.66,205.51,14,1,2,February
+B-2026-0129,2026-02-21,Q1 2026,Line C,Evening,Smartphone Lite,Prime Circuits,Display Module,1000,987,13,1.3,Display Defect,Minor,2792.1,178.11,9,0,2,February
+B-2026-0288,2026-02-21,Q1 2026,Line A,Morning,Smartphone X2,Orion Plastics,Battery Cell,1000,967,33,3.3,Battery Fault,Major,7087.65,452.13,24,1,2,February
+B-2026-0437,2026-02-21,Q1 2026,Line D,Evening,Smartwatch S2,Prime Circuits,Charging Port,1000,979,21,2.1,Charging Failure,Minor,4510.32,287.72,22,1,2,February
+B-2026-0228,2026-02-22,Q1 2026,Line C,Morning,Smartphone X2,Nova Electronics,Charging Port,1000,991,9,0.9,Battery Fault,Major,1932.99,123.31,22,0,2,February
+B-2026-0242,2026-02-22,Q1 2026,Line C,Morning,Smartwatch S2,Nova Electronics,Battery Cell,1000,983,17,1.7,Charging Failure,Minor,3651.21,232.92,13,1,2,February
+B-2026-0260,2026-02-22,Q1 2026,Line A,Night,Smartwatch S2,Orion Plastics,Display Module,1000,981,19,1.9,Soldering Issue,Minor,4080.77,260.32,16,1,2,February
+B-2026-0266,2026-02-22,Q1 2026,Line C,Morning,Smartphone Lite,Orion Plastics,Battery Cell,1000,988,12,1.2,Battery Fault,Minor,2577.33,164.41,15,0,2,February
+B-2026-0424,2026-02-22,Q1 2026,Line C,Night,Smartphone X2,Nova Electronics,PCB,1000,984,16,1.6,Battery Fault,Minor,3436.43,219.22,10,1,2,February
+B-2026-0270,2026-02-23,Q1 2026,Line D,Evening,Smartphone X2,Orion Plastics,Battery Cell,1000,988,12,1.2,Battery Fault,Minor,2577.33,164.41,7,0,2,February
+B-2026-0394,2026-02-23,Q1 2026,Line A,Morning,Smartphone X1,Apex Components,Camera Module,1000,985,15,1.5,Camera Misalignment,Major,3221.66,205.51,7,1,2,February
+B-2026-0137,2026-02-24,Q1 2026,Line A,Morning,Smartphone Lite,Vertex Materials,Display Module,1000,977,23,2.3,Display Defect,Minor,4939.87,315.12,17,1,2,February
+B-2026-0193,2026-02-24,Q1 2026,Line D,Night,Smartwatch S2,Apex Components,Camera Module,1000,980,20,2.0,Cosmetic Damage,Minor,4295.54,274.02,12,1,2,February
+B-2026-0269,2026-02-25,Q1 2026,Line B,Evening,Smartphone X1,Apex Components,Display Module,1000,979,21,2.1,Display Defect,Minor,4510.32,287.72,14,1,2,February
+B-2026-0323,2026-02-25,Q1 2026,Line A,Morning,Smartphone X1,Vertex Materials,Charging Port,1000,985,15,1.5,Battery Fault,Minor,3221.66,205.51,15,1,2,February
+B-2026-0343,2026-02-25,Q1 2026,Line A,Night,Smartphone Lite,Nova Electronics,Charging Port,1000,984,16,1.6,PCB Failure,Minor,3436.43,219.22,16,1,2,February
+B-2026-0040,2026-02-26,Q1 2026,Line D,Night,Wireless Earbuds,Apex Components,Display Module,1000,983,17,1.7,Camera Misalignment,Critical,3651.21,232.92,23,1,2,February
+B-2026-0085,2026-02-26,Q1 2026,Line A,Evening,Smartphone X2,Vertex Materials,Charging Port,1000,986,14,1.4,Soldering Issue,Minor,3006.88,191.81,6,0,2,February
+B-2026-0192,2026-02-26,Q1 2026,Line A,Night,Smartphone X2,Vertex Materials,Charging Port,1000,981,19,1.9,Soldering Issue,Minor,4080.77,260.32,19,1,2,February
+B-2026-0240,2026-02-26,Q1 2026,Line C,Night,Smartphone X2,Vertex Materials,Display Module,1000,985,15,1.5,Charging Failure,Minor,3221.66,205.51,10,1,2,February
+B-2026-0245,2026-02-26,Q1 2026,Line C,Evening,Wireless Earbuds,Nova Electronics,Display Module,1000,977,23,2.3,Display Defect,Major,4939.87,315.12,8,1,2,February
+B-2026-0026,2026-02-27,Q1 2026,Line C,Morning,Smartphone Lite,Apex Components,Battery Cell,1000,982,18,1.8,Cosmetic Damage,Minor,3865.99,246.62,25,1,2,February
+B-2026-0099,2026-02-27,Q1 2026,Line C,Night,Smartphone X2,Prime Circuits,Back Cover,1000,984,16,1.6,Display Defect,Minor,3436.43,219.22,6,1,2,February
+B-2026-0130,2026-02-27,Q1 2026,Line B,Morning,Smartphone X1,Apex Components,Display Module,1000,982,18,1.8,Display Defect,Minor,3865.99,246.62,16,1,2,February
+B-2026-0341,2026-02-27,Q1 2026,Line C,Morning,Smartphone X1,Prime Circuits,PCB,1000,977,23,2.3,Soldering Issue,Minor,4939.87,315.12,15,1,2,February
+B-2026-0003,2026-02-28,Q1 2026,Line C,Evening,Smartphone X2,Prime Circuits,Back Cover,1000,983,17,1.7,PCB Failure,Minor,3651.21,232.92,18,1,2,February
+B-2026-0123,2026-02-28,Q1 2026,Line B,Morning,Smartphone Lite,Nova Electronics,Camera Module,1000,982,18,1.8,Camera Misalignment,Major,3865.99,246.62,21,1,2,February
+B-2026-0244,2026-02-28,Q1 2026,Line A,Morning,Smartphone X2,Apex Components,Display Module,1000,973,27,2.7,Soldering Issue,Minor,5798.98,369.93,19,1,2,February
+B-2026-0108,2026-03-01,Q1 2026,Line C,Evening,Smartphone X1,Apex Components,Back Cover,1000,987,13,1.3,Display Defect,Critical,2792.1,178.11,10,0,3,March
+B-2026-0156,2026-03-01,Q1 2026,Line C,Evening,Wireless Earbuds,Nova Electronics,Display Module,1000,966,34,3.4,Camera Misalignment,Major,7302.42,465.83,23,1,3,March
+B-2026-0162,2026-03-01,Q1 2026,Line C,Night,Smartphone X1,Nova Electronics,PCB,1000,985,15,1.5,Soldering Issue,Major,3221.66,205.51,13,1,3,March
+B-2026-0237,2026-03-01,Q1 2026,Line A,Night,Smartwatch S2,Nova Electronics,Battery Cell,1000,979,21,2.1,Soldering Issue,Minor,4510.32,287.72,15,1,3,March
+B-2026-0255,2026-03-01,Q1 2026,Line B,Night,Smartphone X2,Vertex Materials,Back Cover,1000,985,15,1.5,Soldering Issue,Minor,3221.66,205.51,22,1,3,March
+B-2026-0311,2026-03-01,Q1 2026,Line A,Night,Wireless Earbuds,Orion Plastics,Display Module,1000,984,16,1.6,Camera Misalignment,Major,3436.43,219.22,8,1,3,March
+B-2026-0316,2026-03-01,Q1 2026,Line D,Evening,Smartphone Lite,Nova Electronics,Back Cover,1000,988,12,1.2,Camera Misalignment,Minor,2577.33,164.41,10,0,3,March
+B-2026-0372,2026-03-01,Q1 2026,Line C,Morning,Smartphone X1,Orion Plastics,Charging Port,1000,991,9,0.9,Charging Failure,Major,1932.99,123.31,9,0,3,March
+B-2026-0446,2026-03-01,Q1 2026,Line A,Evening,Smartphone X2,Vertex Materials,Battery Cell,1000,982,18,1.8,Camera Misalignment,Minor,3865.99,246.62,22,1,3,March
+B-2026-0080,2026-03-02,Q1 2026,Line D,Evening,Smartphone Lite,Apex Components,Back Cover,1000,987,13,1.3,Cosmetic Damage,Minor,2792.1,178.11,16,0,3,March
+B-2026-0122,2026-03-02,Q1 2026,Line D,Morning,Smartphone Lite,Prime Circuits,PCB,1000,978,22,2.2,Cosmetic Damage,Major,4725.1,301.42,23,1,3,March
+B-2026-0257,2026-03-02,Q1 2026,Line A,Morning,Smartphone X1,Apex Components,Display Module,1000,985,15,1.5,Cosmetic Damage,Major,3221.66,205.51,11,1,3,March
+B-2026-0283,2026-03-02,Q1 2026,Line D,Evening,Smartphone X1,Apex Components,Camera Module,1000,983,17,1.7,Display Defect,Minor,3651.21,232.92,17,1,3,March
+B-2026-0312,2026-03-02,Q1 2026,Line C,Morning,Smartphone X2,Nova Electronics,PCB,1000,981,19,1.9,Cosmetic Damage,Major,4080.77,260.32,21,1,3,March
+B-2026-0416,2026-03-02,Q1 2026,Line C,Morning,Smartphone X1,Orion Plastics,Charging Port,1000,987,13,1.3,PCB Failure,Minor,2792.1,178.11,17,0,3,March
+B-2026-0049,2026-03-03,Q1 2026,Line C,Night,Smartphone X1,Prime Circuits,Camera Module,1000,987,13,1.3,Cosmetic Damage,Minor,2792.1,178.11,13,0,3,March
+B-2026-0060,2026-03-03,Q1 2026,Line C,Morning,Smartphone X2,Apex Components,PCB,1000,971,29,2.9,Soldering Issue,Major,6228.54,397.33,28,1,3,March
+B-2026-0075,2026-03-03,Q1 2026,Line C,Night,Smartphone X1,Prime Circuits,Battery Cell,1000,981,19,1.9,Soldering Issue,Major,4080.77,260.32,6,1,3,March
+B-2026-0098,2026-03-03,Q1 2026,Line B,Evening,Smartphone Lite,Orion Plastics,Camera Module,1000,982,18,1.8,Battery Fault,Minor,3865.99,246.62,19,1,3,March
+B-2026-0191,2026-03-03,Q1 2026,Line B,Night,Smartphone X1,Prime Circuits,Back Cover,1000,988,12,1.2,Camera Misalignment,Major,2577.33,164.41,19,0,3,March
+B-2026-0008,2026-03-04,Q1 2026,Line D,Morning,Wireless Earbuds,Apex Components,Camera Module,1000,982,18,1.8,PCB Failure,Major,3865.99,246.62,14,1,3,March
+B-2026-0175,2026-03-04,Q1 2026,Line B,Night,Smartphone X2,Nova Electronics,Display Module,1000,974,26,2.6,Soldering Issue,Minor,5584.21,356.22,21,1,3,March
+B-2026-0184,2026-03-04,Q1 2026,Line A,Morning,Smartphone X1,Apex Components,Camera Module,1000,977,23,2.3,Cosmetic Damage,Minor,4939.87,315.12,17,1,3,March
+B-2026-0204,2026-03-04,Q1 2026,Line A,Evening,Smartphone Lite,Nova Electronics,Display Module,1000,978,22,2.2,Charging Failure,Minor,4725.1,301.42,19,1,3,March
+B-2026-0422,2026-03-04,Q1 2026,Line A,Morning,Smartphone X1,Nova Electronics,Battery Cell,1000,965,35,3.5,Soldering Issue,Minor,7517.2,479.53,31,1,3,March
+B-2026-0043,2026-03-05,Q1 2026,Line A,Morning,Wireless Earbuds,Vertex Materials,Charging Port,1000,980,20,2.0,Charging Failure,Minor,4295.54,274.02,18,1,3,March
+B-2026-0086,2026-03-05,Q1 2026,Line B,Evening,Smartphone X1,Prime Circuits,Charging Port,1000,984,16,1.6,Battery Fault,Minor,3436.43,219.22,17,1,3,March
+B-2026-0110,2026-03-05,Q1 2026,Line A,Night,Wireless Earbuds,Nova Electronics,Camera Module,1000,982,18,1.8,Cosmetic Damage,Minor,3865.99,246.62,0,1,3,March
+B-2026-0223,2026-03-05,Q1 2026,Line C,Morning,Wireless Earbuds,Nova Electronics,Display Module,1000,985,15,1.5,Battery Fault,Minor,3221.66,205.51,12,1,3,March
+B-2026-0015,2026-03-06,Q1 2026,Line A,Evening,Wireless Earbuds,Prime Circuits,Battery Cell,1000,979,21,2.1,Battery Fault,Minor,4510.32,287.72,24,1,3,March
+B-2026-0177,2026-03-06,Q1 2026,Line D,Morning,Smartphone X1,Vertex Materials,Camera Module,1000,985,15,1.5,Battery Fault,Major,3221.66,205.51,9,1,3,March
+B-2026-0212,2026-03-06,Q1 2026,Line A,Evening,Smartphone Lite,Apex Components,Back Cover,1000,980,20,2.0,Charging Failure,Minor,4295.54,274.02,17,1,3,March
+B-2026-0225,2026-03-06,Q1 2026,Line C,Evening,Smartphone X2,Apex Components,Camera Module,1000,980,20,2.0,Battery Fault,Minor,4295.54,274.02,23,1,3,March
+B-2026-0236,2026-03-06,Q1 2026,Line C,Night,Wireless Earbuds,Prime Circuits,Camera Module,1000,982,18,1.8,Display Defect,Minor,3865.99,246.62,13,1,3,March
+B-2026-0395,2026-03-06,Q1 2026,Line A,Evening,Smartphone Lite,Apex Components,PCB,1000,985,15,1.5,Cosmetic Damage,Minor,3221.66,205.51,25,1,3,March
+B-2026-0430,2026-03-06,Q1 2026,Line D,Morning,Wireless Earbuds,Nova Electronics,PCB,1000,982,18,1.8,Display Defect,Minor,3865.99,246.62,12,1,3,March
+B-2026-0174,2026-03-07,Q1 2026,Line B,Morning,Smartphone Lite,Prime Circuits,Display Module,1000,982,18,1.8,Display Defect,Major,3865.99,246.62,14,1,3,March
+B-2026-0317,2026-03-07,Q1 2026,Line C,Night,Smartphone X1,Apex Components,PCB,1000,982,18,1.8,Cosmetic Damage,Minor,3865.99,246.62,21,1,3,March
+B-2026-0318,2026-03-07,Q1 2026,Line D,Night,Smartphone X2,Apex Components,Battery Cell,1000,983,17,1.7,Display Defect,Major,3651.21,232.92,13,1,3,March
+B-2026-0013,2026-03-08,Q1 2026,Line D,Night,Smartwatch S2,Vertex Materials,Battery Cell,1000,988,12,1.2,Cosmetic Damage,Major,2577.33,164.41,19,0,3,March
+B-2026-0059,2026-03-08,Q1 2026,Line B,Evening,Smartphone X1,Apex Components,Display Module,1000,980,20,2.0,Charging Failure,Minor,4295.54,274.02,13,1,3,March
+B-2026-0215,2026-03-08,Q1 2026,Line C,Evening,Smartphone Lite,Nova Electronics,Camera Module,1000,988,12,1.2,Soldering Issue,Major,2577.33,164.41,11,0,3,March
+B-2026-0377,2026-03-08,Q1 2026,Line D,Morning,Smartphone X1,Orion Plastics,Charging Port,1000,982,18,1.8,PCB Failure,Major,3865.99,246.62,10,1,3,March
+B-2026-0432,2026-03-08,Q1 2026,Line D,Morning,Smartphone X2,Orion Plastics,Charging Port,1000,983,17,1.7,Charging Failure,Minor,3651.21,232.92,15,1,3,March
+B-2026-0062,2026-03-09,Q1 2026,Line A,Morning,Smartphone X2,Nova Electronics,Display Module,1000,987,13,1.3,Charging Failure,Minor,2792.1,178.11,15,0,3,March
+B-2026-0360,2026-03-09,Q1 2026,Line D,Evening,Smartphone X2,Prime Circuits,Camera Module,1000,979,21,2.1,PCB Failure,Minor,4510.32,287.72,15,1,3,March
+B-2026-0378,2026-03-09,Q1 2026,Line D,Morning,Smartphone X1,Nova Electronics,PCB,1000,988,12,1.2,Charging Failure,Major,2577.33,164.41,9,0,3,March
+B-2026-0391,2026-03-09,Q1 2026,Line C,Night,Smartphone X2,Nova Electronics,PCB,1000,976,24,2.4,Battery Fault,Minor,5154.65,328.82,18,1,3,March
+B-2026-0014,2026-03-10,Q1 2026,Line A,Night,Smartphone X2,Apex Components,Camera Module,1000,987,13,1.3,Battery Fault,Minor,2792.1,178.11,5,0,3,March
+B-2026-0042,2026-03-10,Q1 2026,Line B,Evening,Smartphone X2,Orion Plastics,Charging Port,1000,978,22,2.2,Display Defect,Minor,4725.1,301.42,20,1,3,March
+B-2026-0051,2026-03-10,Q1 2026,Line B,Morning,Smartwatch S2,Prime Circuits,Back Cover,1000,984,16,1.6,Battery Fault,Minor,3436.43,219.22,13,1,3,March
+B-2026-0128,2026-03-10,Q1 2026,Line C,Night,Smartphone X2,Apex Components,Display Module,1000,978,22,2.2,Battery Fault,Major,4725.1,301.42,17,1,3,March
+B-2026-0207,2026-03-10,Q1 2026,Line D,Evening,Wireless Earbuds,Vertex Materials,Battery Cell,1000,980,20,2.0,Battery Fault,Major,4295.54,274.02,20,1,3,March
+B-2026-0234,2026-03-10,Q1 2026,Line D,Morning,Smartphone X1,Prime Circuits,Camera Module,1000,989,11,1.1,Camera Misalignment,Major,2362.55,150.71,8,0,3,March
+B-2026-0247,2026-03-10,Q1 2026,Line B,Night,Smartphone Lite,Orion Plastics,Display Module,1000,978,22,2.2,PCB Failure,Major,4725.1,301.42,19,1,3,March
+B-2026-0423,2026-03-10,Q1 2026,Line C,Night,Smartphone X2,Prime Circuits,Display Module,1000,981,19,1.9,Battery Fault,Major,4080.77,260.32,15,1,3,March
+B-2026-0002,2026-03-11,Q1 2026,Line A,Night,Wireless Earbuds,Vertex Materials,Back Cover,1000,990,10,1.0,Display Defect,Minor,2147.77,137.01,15,0,3,March
+B-2026-0089,2026-03-11,Q1 2026,Line B,Morning,Smartphone Lite,Nova Electronics,Battery Cell,1000,968,32,3.2,Cosmetic Damage,Major,6872.87,438.43,22,1,3,March
+B-2026-0173,2026-03-11,Q1 2026,Line B,Evening,Smartphone X2,Apex Components,Back Cover,1000,990,10,1.0,Display Defect,Minor,2147.77,137.01,7,0,3,March
+B-2026-0320,2026-03-11,Q1 2026,Line A,Night,Smartphone X2,Apex Components,Battery Cell,1000,982,18,1.8,Battery Fault,Minor,3865.99,246.62,17,1,3,March
+B-2026-0370,2026-03-11,Q1 2026,Line A,Morning,Smartphone X2,Vertex Materials,Charging Port,1000,974,26,2.6,Cosmetic Damage,Major,5584.21,356.22,10,1,3,March
+B-2026-0402,2026-03-11,Q1 2026,Line D,Evening,Smartwatch S2,Nova Electronics,Display Module,1000,984,16,1.6,Display Defect,Minor,3436.43,219.22,6,1,3,March
+B-2026-0016,2026-03-12,Q1 2026,Line D,Morning,Wireless Earbuds,Nova Electronics,Battery Cell,1000,969,31,3.1,PCB Failure,Minor,6658.09,424.73,19,1,3,March
+B-2026-0025,2026-03-12,Q1 2026,Line B,Morning,Smartphone X2,Orion Plastics,Camera Module,1000,981,19,1.9,Display Defect,Minor,4080.77,260.32,7,1,3,March
+B-2026-0050,2026-03-12,Q1 2026,Line C,Morning,Smartphone Lite,Vertex Materials,Back Cover,1000,987,13,1.3,Soldering Issue,Minor,2792.1,178.11,12,0,3,March
+B-2026-0106,2026-03-12,Q1 2026,Line C,Morning,Wireless Earbuds,Nova Electronics,Charging Port,1000,979,21,2.1,Camera Misalignment,Minor,4510.32,287.72,19,1,3,March
+B-2026-0107,2026-03-12,Q1 2026,Line A,Night,Smartphone Lite,Vertex Materials,Display Module,1000,974,26,2.6,Camera Misalignment,Major,5584.21,356.22,7,1,3,March
+B-2026-0112,2026-03-12,Q1 2026,Line A,Night,Wireless Earbuds,Nova Electronics,Charging Port,1000,978,22,2.2,Display Defect,Major,4725.1,301.42,21,1,3,March
+B-2026-0160,2026-03-12,Q1 2026,Line B,Night,Smartphone X1,Orion Plastics,Battery Cell,1000,978,22,2.2,Soldering Issue,Minor,4725.1,301.42,15,1,3,March
+B-2026-0210,2026-03-12,Q1 2026,Line A,Morning,Smartphone X1,Orion Plastics,Display Module,1000,973,27,2.7,Soldering Issue,Major,5798.98,369.93,17,1,3,March
+B-2026-0249,2026-03-12,Q1 2026,Line A,Evening,Smartphone X1,Orion Plastics,Charging Port,1000,987,13,1.3,Soldering Issue,Major,2792.1,178.11,7,0,3,March
+B-2026-0278,2026-03-12,Q1 2026,Line D,Morning,Wireless Earbuds,Orion Plastics,PCB,1000,983,17,1.7,Battery Fault,Minor,3651.21,232.92,8,1,3,March
+B-2026-0071,2026-03-13,Q1 2026,Line D,Evening,Smartphone X1,Apex Components,PCB,1000,982,18,1.8,Camera Misalignment,Critical,3865.99,246.62,10,1,3,March
+B-2026-0105,2026-03-13,Q1 2026,Line B,Night,Smartphone X1,Apex Components,Display Module,1000,983,17,1.7,Display Defect,Minor,3651.21,232.92,15,1,3,March
+B-2026-0135,2026-03-13,Q1 2026,Line C,Night,Smartphone X1,Orion Plastics,Display Module,1000,987,13,1.3,Display Defect,Minor,2792.1,178.11,16,0,3,March
+B-2026-0213,2026-03-13,Q1 2026,Line C,Morning,Smartphone Lite,Vertex Materials,PCB,1000,969,31,3.1,Soldering Issue,Major,6658.09,424.73,22,1,3,March
+B-2026-0261,2026-03-13,Q1 2026,Line B,Morning,Smartphone Lite,Apex Components,Battery Cell,1000,982,18,1.8,Battery Fault,Minor,3865.99,246.62,8,1,3,March
+B-2026-0092,2026-03-14,Q1 2026,Line B,Morning,Smartphone Lite,Nova Electronics,PCB,1000,968,32,3.2,Battery Fault,Major,6872.87,438.43,20,1,3,March
+B-2026-0103,2026-03-14,Q1 2026,Line C,Morning,Smartwatch S2,Vertex Materials,Camera Module,1000,984,16,1.6,PCB Failure,Major,3436.43,219.22,22,1,3,March
+B-2026-0227,2026-03-14,Q1 2026,Line D,Morning,Smartphone X2,Orion Plastics,Back Cover,1000,986,14,1.4,Charging Failure,Minor,3006.88,191.81,16,0,3,March
+B-2026-0291,2026-03-14,Q1 2026,Line A,Evening,Wireless Earbuds,Prime Circuits,Back Cover,1000,987,13,1.3,Cosmetic Damage,Critical,2792.1,178.11,6,0,3,March
+B-2026-0336,2026-03-14,Q1 2026,Line A,Evening,Smartphone X2,Prime Circuits,Camera Module,1000,982,18,1.8,Battery Fault,Major,3865.99,246.62,28,1,3,March
+B-2026-0428,2026-03-14,Q1 2026,Line C,Night,Smartphone X2,Nova Electronics,Charging Port,1000,978,22,2.2,Battery Fault,Major,4725.1,301.42,17,1,3,March
+B-2026-0149,2026-03-15,Q1 2026,Line B,Evening,Smartphone X1,Vertex Materials,Back Cover,1000,985,15,1.5,Battery Fault,Minor,3221.66,205.51,13,1,3,March
+B-2026-0166,2026-03-15,Q1 2026,Line C,Morning,Smartphone X1,Vertex Materials,Back Cover,1000,981,19,1.9,PCB Failure,Major,4080.77,260.32,9,1,3,March
+B-2026-0028,2026-03-16,Q1 2026,Line B,Morning,Smartphone X1,Apex Components,Display Module,1000,986,14,1.4,Cosmetic Damage,Major,3006.88,191.81,20,0,3,March
+B-2026-0038,2026-03-16,Q1 2026,Line B,Night,Wireless Earbuds,Orion Plastics,Display Module,1000,986,14,1.4,Display Defect,Minor,3006.88,191.81,21,0,3,March
+B-2026-0084,2026-03-16,Q1 2026,Line B,Morning,Smartphone X1,Nova Electronics,Display Module,1000,982,18,1.8,Soldering Issue,Major,3865.99,246.62,22,1,3,March
+B-2026-0090,2026-03-16,Q1 2026,Line B,Night,Smartphone Lite,Nova Electronics,PCB,1000,983,17,1.7,Soldering Issue,Critical,3651.21,232.92,19,1,3,March
+B-2026-0101,2026-03-16,Q1 2026,Line C,Night,Smartphone X2,Orion Plastics,Display Module,1000,981,19,1.9,Soldering Issue,Minor,4080.77,260.32,8,1,3,March
+B-2026-0302,2026-03-16,Q1 2026,Line D,Evening,Smartphone X2,Apex Components,PCB,1000,982,18,1.8,PCB Failure,Minor,3865.99,246.62,16,1,3,March
+B-2026-0334,2026-03-16,Q1 2026,Line C,Night,Smartwatch S2,Orion Plastics,Battery Cell,1000,983,17,1.7,Battery Fault,Major,3651.21,232.92,16,1,3,March
+B-2026-0388,2026-03-16,Q1 2026,Line D,Morning,Smartphone X2,Prime Circuits,Battery Cell,1000,983,17,1.7,Display Defect,Major,3651.21,232.92,11,1,3,March
+B-2026-0433,2026-03-16,Q1 2026,Line B,Evening,Smartphone X2,Vertex Materials,Back Cover,1000,978,22,2.2,Display Defect,Minor,4725.1,301.42,11,1,3,March
+B-2026-0019,2026-03-17,Q1 2026,Line C,Morning,Smartphone X2,Orion Plastics,Display Module,1000,980,20,2.0,Soldering Issue,Major,4295.54,274.02,7,1,3,March
+B-2026-0093,2026-03-17,Q1 2026,Line C,Morning,Smartphone X1,Vertex Materials,PCB,1000,984,16,1.6,Soldering Issue,Minor,3436.43,219.22,14,1,3,March
+B-2026-0125,2026-03-18,Q1 2026,Line A,Evening,Smartphone X1,Orion Plastics,Battery Cell,1000,990,10,1.0,Battery Fault,Minor,2147.77,137.01,7,0,3,March
+B-2026-0146,2026-03-18,Q1 2026,Line D,Morning,Smartphone X1,Orion Plastics,Battery Cell,1000,988,12,1.2,Charging Failure,Minor,2577.33,164.41,18,0,3,March
+B-2026-0297,2026-03-18,Q1 2026,Line B,Morning,Smartphone X1,Vertex Materials,Battery Cell,1000,979,21,2.1,Battery Fault,Major,4510.32,287.72,16,1,3,March
+B-2026-0361,2026-03-18,Q1 2026,Line C,Evening,Smartphone X1,Apex Components,Display Module,1000,982,18,1.8,Display Defect,Minor,3865.99,246.62,13,1,3,March
+B-2026-0006,2026-03-19,Q1 2026,Line A,Morning,Smartphone X1,Orion Plastics,Battery Cell,1000,972,28,2.8,Battery Fault,Minor,6013.76,383.63,22,1,3,March
+B-2026-0037,2026-03-19,Q1 2026,Line D,Evening,Wireless Earbuds,Prime Circuits,Charging Port,1000,988,12,1.2,Cosmetic Damage,Minor,2577.33,164.41,16,0,3,March
+B-2026-0151,2026-03-19,Q1 2026,Line A,Morning,Smartphone X1,Nova Electronics,Back Cover,1000,980,20,2.0,Camera Misalignment,Minor,4295.54,274.02,18,1,3,March
+B-2026-0232,2026-03-19,Q1 2026,Line D,Evening,Smartphone Lite,Vertex Materials,Charging Port,1000,988,12,1.2,Cosmetic Damage,Minor,2577.33,164.41,5,0,3,March
+B-2026-0427,2026-03-19,Q1 2026,Line D,Morning,Wireless Earbuds,Vertex Materials,PCB,1000,983,17,1.7,Soldering Issue,Minor,3651.21,232.92,11,1,3,March
+B-2026-0396,2026-03-20,Q1 2026,Line D,Night,Smartphone Lite,Nova Electronics,Camera Module,1000,981,19,1.9,Charging Failure,Minor,4080.77,260.32,26,1,3,March
+B-2026-0035,2026-03-21,Q1 2026,Line C,Evening,Smartphone Lite,Prime Circuits,Display Module,1000,974,26,2.6,Camera Misalignment,Major,5584.21,356.22,20,1,3,March
+B-2026-0375,2026-03-21,Q1 2026,Line C,Morning,Smartphone X2,Prime Circuits,Camera Module,1000,990,10,1.0,Battery Fault,Minor,2147.77,137.01,12,0,3,March
+B-2026-0048,2026-03-22,Q1 2026,Line A,Morning,Smartphone Lite,Nova Electronics,PCB,1000,988,12,1.2,Display Defect,Major,2577.33,164.41,14,0,3,March
+B-2026-0095,2026-03-22,Q1 2026,Line D,Evening,Smartphone X2,Apex Components,Battery Cell,1000,984,16,1.6,Battery Fault,Major,3436.43,219.22,15,1,3,March
+B-2026-0304,2026-03-22,Q1 2026,Line D,Evening,Smartphone X2,Prime Circuits,Display Module,1000,984,16,1.6,Camera Misalignment,Major,3436.43,219.22,8,1,3,March
+B-2026-0358,2026-03-22,Q1 2026,Line A,Evening,Smartphone X2,Vertex Materials,PCB,1000,972,28,2.8,Soldering Issue,Minor,6013.76,383.63,21,1,3,March
+B-2026-0362,2026-03-22,Q1 2026,Line A,Morning,Smartwatch S2,Orion Plastics,Battery Cell,1000,992,8,0.8,Display Defect,Critical,1718.22,109.61,8,0,3,March
+B-2026-0364,2026-03-22,Q1 2026,Line A,Evening,Wireless Earbuds,Orion Plastics,Battery Cell,1000,978,22,2.2,Battery Fault,Minor,4725.1,301.42,21,1,3,March
+B-2026-0389,2026-03-22,Q1 2026,Line D,Evening,Smartwatch S2,Prime Circuits,Battery Cell,1000,985,15,1.5,Soldering Issue,Minor,3221.66,205.51,16,1,3,March
+B-2026-0067,2026-03-23,Q1 2026,Line A,Morning,Smartphone X1,Nova Electronics,Battery Cell,1000,980,20,2.0,Camera Misalignment,Minor,4295.54,274.02,13,1,3,March
+B-2026-0179,2026-03-23,Q1 2026,Line A,Night,Smartphone X1,Nova Electronics,PCB,1000,970,30,3.0,Charging Failure,Minor,6443.31,411.03,16,1,3,March
+B-2026-0202,2026-03-23,Q1 2026,Line A,Evening,Smartphone X1,Nova Electronics,Battery Cell,1000,986,14,1.4,Battery Fault,Major,3006.88,191.81,15,0,3,March
+B-2026-0220,2026-03-23,Q1 2026,Line B,Night,Smartphone X2,Orion Plastics,Display Module,1000,984,16,1.6,Battery Fault,Major,3436.43,219.22,13,1,3,March
+B-2026-0345,2026-03-23,Q1 2026,Line C,Evening,Smartphone Lite,Apex Components,Back Cover,1000,984,16,1.6,PCB Failure,Minor,3436.43,219.22,13,1,3,March
+B-2026-0153,2026-03-24,Q1 2026,Line B,Morning,Smartphone Lite,Apex Components,Back Cover,1000,987,13,1.3,Soldering Issue,Major,2792.1,178.11,11,0,3,March
+B-2026-0324,2026-03-24,Q1 2026,Line D,Night,Smartphone X1,Prime Circuits,Display Module,1000,985,15,1.5,PCB Failure,Major,3221.66,205.51,6,1,3,March
+B-2026-0024,2026-03-25,Q1 2026,Line B,Evening,Smartwatch S2,Vertex Materials,PCB,1000,982,18,1.8,Camera Misalignment,Minor,3865.99,246.62,3,1,3,March
+B-2026-0061,2026-03-25,Q1 2026,Line B,Evening,Smartphone X2,Orion Plastics,Display Module,1000,975,25,2.5,Display Defect,Major,5369.43,342.52,10,1,3,March
+B-2026-0264,2026-03-25,Q1 2026,Line C,Night,Wireless Earbuds,Orion Plastics,Back Cover,1000,991,9,0.9,Battery Fault,Minor,1932.99,123.31,13,0,3,March
+B-2026-0421,2026-03-25,Q1 2026,Line D,Evening,Smartphone Lite,Nova Electronics,Camera Module,1000,981,19,1.9,Display Defect,Minor,4080.77,260.32,24,1,3,March
+B-2026-0438,2026-03-25,Q1 2026,Line A,Evening,Smartphone X2,Orion Plastics,PCB,1000,992,8,0.8,Soldering Issue,Minor,1718.22,109.61,10,0,3,March
+B-2026-0081,2026-03-26,Q1 2026,Line B,Morning,Smartphone Lite,Apex Components,Camera Module,1000,984,16,1.6,Charging Failure,Minor,3436.43,219.22,19,1,3,March
+B-2026-0181,2026-03-26,Q1 2026,Line D,Evening,Wireless Earbuds,Orion Plastics,Battery Cell,1000,987,13,1.3,Cosmetic Damage,Minor,2792.1,178.11,7,0,3,March
+B-2026-0286,2026-03-26,Q1 2026,Line A,Evening,Smartphone X2,Orion Plastics,Display Module,1000,988,12,1.2,Soldering Issue,Major,2577.33,164.41,8,0,3,March
+B-2026-0319,2026-03-26,Q1 2026,Line D,Morning,Smartphone X2,Apex Components,Camera Module,1000,979,21,2.1,Battery Fault,Minor,4510.32,287.72,16,1,3,March
+B-2026-0348,2026-03-26,Q1 2026,Line B,Night,Smartphone X2,Apex Components,Camera Module,1000,983,17,1.7,PCB Failure,Minor,3651.21,232.92,18,1,3,March
+B-2026-0382,2026-03-26,Q1 2026,Line D,Night,Smartphone Lite,Prime Circuits,Charging Port,1000,985,15,1.5,Display Defect,Minor,3221.66,205.51,23,1,3,March
+B-2026-0409,2026-03-26,Q1 2026,Line B,Night,Smartphone X1,Prime Circuits,Back Cover,1000,985,15,1.5,Soldering Issue,Major,3221.66,205.51,18,1,3,March
+B-2026-0293,2026-03-27,Q1 2026,Line C,Morning,Smartphone X2,Vertex Materials,Battery Cell,1000,976,24,2.4,Battery Fault,Major,5154.65,328.82,17,1,3,March
+B-2026-0340,2026-03-27,Q1 2026,Line C,Morning,Smartwatch S2,Prime Circuits,Display Module,1000,973,27,2.7,Display Defect,Major,5798.98,369.93,13,1,3,March
+B-2026-0383,2026-03-27,Q1 2026,Line A,Morning,Smartphone Lite,Vertex Materials,PCB,1000,989,11,1.1,Battery Fault,Major,2362.55,150.71,15,0,3,March
+B-2026-0195,2026-03-28,Q1 2026,Line D,Morning,Smartphone X1,Orion Plastics,Back Cover,1000,982,18,1.8,Cosmetic Damage,Major,3865.99,246.62,13,1,3,March
+B-2026-0200,2026-03-28,Q1 2026,Line C,Evening,Smartphone X2,Nova Electronics,Charging Port,1000,985,15,1.5,Battery Fault,Minor,3221.66,205.51,8,1,3,March
+B-2026-0274,2026-03-28,Q1 2026,Line B,Night,Smartphone X2,Vertex Materials,Display Module,1000,976,24,2.4,Display Defect,Minor,5154.65,328.82,16,1,3,March
+B-2026-0337,2026-03-28,Q1 2026,Line B,Evening,Smartphone X1,Vertex Materials,Display Module,1000,977,23,2.3,Camera Misalignment,Major,4939.87,315.12,19,1,3,March
+B-2026-0448,2026-03-28,Q1 2026,Line D,Night,Wireless Earbuds,Vertex Materials,Back Cover,1000,980,20,2.0,Display Defect,Minor,4295.54,274.02,14,1,3,March
+B-2026-0012,2026-03-29,Q1 2026,Line B,Evening,Smartphone X1,Vertex Materials,Charging Port,1000,982,18,1.8,Charging Failure,Major,3865.99,246.62,12,1,3,March
+B-2026-0046,2026-03-29,Q1 2026,Line A,Evening,Smartphone X2,Nova Electronics,PCB,1000,981,19,1.9,Soldering Issue,Major,4080.77,260.32,15,1,3,March
+B-2026-0064,2026-03-29,Q1 2026,Line C,Evening,Wireless Earbuds,Apex Components,Battery Cell,1000,979,21,2.1,Display Defect,Major,4510.32,287.72,17,1,3,March
+B-2026-0208,2026-03-29,Q1 2026,Line C,Night,Smartwatch S2,Vertex Materials,Display Module,1000,984,16,1.6,Display Defect,Minor,3436.43,219.22,7,1,3,March
+B-2026-0325,2026-03-29,Q1 2026,Line B,Morning,Smartwatch S2,Nova Electronics,Charging Port,1000,982,18,1.8,Soldering Issue,Major,3865.99,246.62,16,1,3,March
+B-2026-0355,2026-03-29,Q1 2026,Line B,Evening,Smartphone Lite,Vertex Materials,Charging Port,1000,980,20,2.0,Camera Misalignment,Minor,4295.54,274.02,23,1,3,March
+B-2026-0404,2026-03-29,Q1 2026,Line C,Evening,Smartphone X1,Apex Components,Display Module,1000,980,20,2.0,Display Defect,Minor,4295.54,274.02,21,1,3,March
+B-2026-0417,2026-03-29,Q1 2026,Line D,Evening,Smartphone X1,Nova Electronics,Camera Module,1000,973,27,2.7,Soldering Issue,Major,5798.98,369.93,11,1,3,March
+B-2026-0441,2026-03-29,Q1 2026,Line C,Morning,Smartphone X2,Vertex Materials,Camera Module,1000,989,11,1.1,Soldering Issue,Minor,2362.55,150.71,10,0,3,March
+B-2026-0141,2026-03-30,Q1 2026,Line B,Night,Smartphone X2,Orion Plastics,Display Module,1000,973,27,2.7,Display Defect,Minor,5798.98,369.93,25,1,3,March
+B-2026-0145,2026-03-31,Q1 2026,Line D,Morning,Smartphone X2,Vertex Materials,Display Module,1000,983,17,1.7,Soldering Issue,Minor,3651.21,232.92,9,1,3,March
+B-2026-0161,2026-03-31,Q1 2026,Line D,Evening,Smartphone X2,Orion Plastics,Display Module,1000,986,14,1.4,Soldering Issue,Critical,3006.88,191.81,10,0,3,March
+B-2026-0265,2026-03-31,Q1 2026,Line C,Morning,Smartphone X1,Apex Components,Charging Port,1000,981,19,1.9,Display Defect,Minor,4080.77,260.32,6,1,3,March
+B-2026-0347,2026-03-31,Q1 2026,Line D,Night,Smartphone X1,Apex Components,Back Cover,1000,967,33,3.3,Camera Misalignment,Critical,7087.65,452.13,19,1,3,March
+B-2026-0356,2026-03-31,Q1 2026,Line C,Evening,Smartphone X1,Vertex Materials,PCB,1000,969,31,3.1,Camera Misalignment,Major,6658.09,424.73,17,1,3,March
+B-2026-0401,2026-03-31,Q1 2026,Line B,Morning,Smartphone Lite,Apex Components,PCB,1000,983,17,1.7,Display Defect,Major,3651.21,232.92,14,1,3,March
+B-2026-0512,2026-04-01,Q2 2026,Line A,Evening,Smartphone X1,Orion Plastics,Battery Cell,1000,968,32,3.2,Soldering Issue,Minor,6872.87,438.43,13,1,4,April
+B-2026-0653,2026-04-01,Q2 2026,Line A,Morning,Smartwatch S2,Vertex Materials,Battery Cell,1000,981,19,1.9,Camera Misalignment,Critical,4080.77,260.32,4,1,4,April
+B-2026-0769,2026-04-01,Q2 2026,Line B,Evening,Smartphone X2,Nova Electronics,Battery Cell,1000,969,31,3.1,Battery Fault,Major,6658.09,424.73,17,1,4,April
+B-2026-0810,2026-04-01,Q2 2026,Line B,Morning,Smartphone X1,Orion Plastics,Display Module,1000,977,23,2.3,Display Defect,Critical,4939.87,315.12,23,1,4,April
+B-2026-0894,2026-04-01,Q2 2026,Line A,Night,Smartphone X1,Prime Circuits,Display Module,1000,988,12,1.2,Camera Misalignment,Minor,2577.33,164.41,4,0,4,April
+B-2026-0461,2026-04-02,Q2 2026,Line B,Night,Smartphone Lite,Nova Electronics,Camera Module,1000,958,42,4.2,Display Defect,Major,9020.64,575.44,25,1,4,April
+B-2026-0488,2026-04-02,Q2 2026,Line A,Evening,Smartphone X2,Vertex Materials,Display Module,1000,974,26,2.6,Battery Fault,Critical,5584.21,356.22,17,1,4,April
+B-2026-0671,2026-04-02,Q2 2026,Line C,Night,Smartphone X1,Nova Electronics,Camera Module,1000,955,45,4.5,Battery Fault,Major,9664.97,616.54,17,2,4,April
+B-2026-0795,2026-04-02,Q2 2026,Line A,Evening,Smartphone X1,Nova Electronics,Camera Module,1000,981,19,1.9,PCB Failure,Critical,4080.77,260.32,15,1,4,April
+B-2026-0796,2026-04-02,Q2 2026,Line D,Night,Wireless Earbuds,Orion Plastics,Battery Cell,1000,982,18,1.8,Soldering Issue,Critical,3865.99,246.62,16,1,4,April
+B-2026-0455,2026-04-03,Q2 2026,Line C,Night,Smartwatch S2,Vertex Materials,Display Module,1000,964,36,3.6,Charging Failure,Minor,7731.98,493.23,17,1,4,April
+B-2026-0479,2026-04-03,Q2 2026,Line D,Night,Wireless Earbuds,Nova Electronics,Back Cover,1000,957,43,4.3,Soldering Issue,Critical,9235.42,589.14,22,2,4,April
+B-2026-0550,2026-04-03,Q2 2026,Line B,Evening,Wireless Earbuds,Nova Electronics,Charging Port,1000,963,37,3.7,Soldering Issue,Critical,7946.75,506.94,21,1,4,April
+B-2026-0579,2026-04-03,Q2 2026,Line C,Night,Smartphone X2,Prime Circuits,Back Cover,1000,972,28,2.8,Charging Failure,Minor,6013.76,383.63,8,1,4,April
+B-2026-0680,2026-04-03,Q2 2026,Line A,Night,Wireless Earbuds,Prime Circuits,Display Module,1000,971,29,2.9,Charging Failure,Major,6228.54,397.33,18,1,4,April
+B-2026-0824,2026-04-03,Q2 2026,Line B,Evening,Smartphone X1,Nova Electronics,Display Module,1000,965,35,3.5,Soldering Issue,Major,7517.2,479.53,27,1,4,April
+B-2026-0517,2026-04-04,Q2 2026,Line C,Morning,Smartphone X2,Vertex Materials,Display Module,1000,970,30,3.0,Battery Fault,Minor,6443.31,411.03,21,1,4,April
+B-2026-0553,2026-04-04,Q2 2026,Line D,Night,Smartphone X2,Prime Circuits,Charging Port,1000,970,30,3.0,Charging Failure,Major,6443.31,411.03,10,1,4,April
+B-2026-0678,2026-04-04,Q2 2026,Line B,Evening,Smartphone X2,Vertex Materials,Camera Module,1000,966,34,3.4,Charging Failure,Minor,7302.42,465.83,21,1,4,April
+B-2026-0790,2026-04-04,Q2 2026,Line B,Night,Smartphone Lite,Vertex Materials,PCB,1000,957,43,4.3,Soldering Issue,Major,9235.42,589.14,30,2,4,April
+B-2026-0888,2026-04-04,Q2 2026,Line C,Evening,Smartphone X2,Nova Electronics,Charging Port,1000,977,23,2.3,Soldering Issue,Major,4939.87,315.12,20,1,4,April
+B-2026-0598,2026-04-05,Q2 2026,Line C,Morning,Smartphone X1,Vertex Materials,Display Module,1000,957,43,4.3,Display Defect,Minor,9235.42,589.14,24,2,4,April
+B-2026-0672,2026-04-05,Q2 2026,Line C,Night,Smartwatch S2,Nova Electronics,Charging Port,1000,981,19,1.9,Camera Misalignment,Critical,4080.77,260.32,13,1,4,April
+B-2026-0696,2026-04-05,Q2 2026,Line D,Evening,Smartwatch S2,Nova Electronics,Battery Cell,1000,953,47,4.7,Charging Failure,Major,10094.53,643.95,21,2,4,April
+B-2026-0730,2026-04-05,Q2 2026,Line D,Evening,Smartphone Lite,Orion Plastics,Charging Port,1000,977,23,2.3,PCB Failure,Major,4939.87,315.12,15,1,4,April
+B-2026-0525,2026-04-06,Q2 2026,Line A,Night,Smartphone X2,Nova Electronics,Camera Module,1000,974,26,2.6,Soldering Issue,Minor,5584.21,356.22,18,1,4,April
+B-2026-0587,2026-04-06,Q2 2026,Line B,Night,Smartphone X1,Apex Components,Battery Cell,1000,953,47,4.7,Soldering Issue,Major,10094.53,643.95,22,2,4,April
+B-2026-0656,2026-04-06,Q2 2026,Line B,Night,Smartphone Lite,Vertex Materials,Display Module,1000,961,39,3.9,PCB Failure,Major,8376.31,534.34,22,1,4,April
+B-2026-0703,2026-04-06,Q2 2026,Line B,Night,Wireless Earbuds,Vertex Materials,PCB,1000,967,33,3.3,Display Defect,Minor,7087.65,452.13,16,1,4,April
+B-2026-0746,2026-04-06,Q2 2026,Line B,Evening,Smartphone X1,Orion Plastics,PCB,1000,970,30,3.0,Battery Fault,Critical,6443.31,411.03,26,1,4,April
+B-2026-0866,2026-04-06,Q2 2026,Line B,Morning,Smartphone X2,Prime Circuits,PCB,1000,952,48,4.8,Soldering Issue,Major,10309.3,657.65,24,2,4,April
+B-2026-0900,2026-04-06,Q2 2026,Line B,Night,Smartphone X1,Nova Electronics,PCB,1000,963,37,3.7,Soldering Issue,Minor,7946.75,506.94,22,1,4,April
+B-2026-0473,2026-04-07,Q2 2026,Line C,Morning,Smartwatch S2,Prime Circuits,Display Module,1000,987,13,1.3,Cosmetic Damage,Minor,2792.1,178.11,12,0,4,April
+B-2026-0580,2026-04-07,Q2 2026,Line C,Night,Smartphone X2,Apex Components,Battery Cell,1000,985,15,1.5,Charging Failure,Minor,3221.66,205.51,3,1,4,April
+B-2026-0634,2026-04-07,Q2 2026,Line A,Evening,Smartwatch S2,Nova Electronics,Battery Cell,1000,976,24,2.4,Charging Failure,Major,5154.65,328.82,11,1,4,April
+B-2026-0747,2026-04-07,Q2 2026,Line C,Evening,Smartphone X2,Prime Circuits,Battery Cell,1000,981,19,1.9,Battery Fault,Major,4080.77,260.32,15,1,4,April
+B-2026-0558,2026-04-08,Q2 2026,Line B,Night,Smartphone X2,Vertex Materials,Camera Module,1000,965,35,3.5,Cosmetic Damage,Major,7517.2,479.53,18,1,4,April
+B-2026-0641,2026-04-08,Q2 2026,Line C,Night,Smartphone X2,Vertex Materials,Display Module,1000,970,30,3.0,Soldering Issue,Minor,6443.31,411.03,19,1,4,April
+B-2026-0529,2026-04-09,Q2 2026,Line C,Morning,Smartphone X1,Vertex Materials,Back Cover,1000,976,24,2.4,Soldering Issue,Minor,5154.65,328.82,20,1,4,April
+B-2026-0532,2026-04-09,Q2 2026,Line C,Night,Smartwatch S2,Prime Circuits,Charging Port,1000,979,21,2.1,Display Defect,Minor,4510.32,287.72,16,1,4,April
+B-2026-0585,2026-04-09,Q2 2026,Line B,Morning,Smartphone X2,Nova Electronics,Charging Port,1000,946,54,5.4,Charging Failure,Minor,11597.97,739.85,23,2,4,April
+B-2026-0615,2026-04-09,Q2 2026,Line D,Evening,Smartphone X2,Orion Plastics,Battery Cell,1000,975,25,2.5,Cosmetic Damage,Minor,5369.43,342.52,18,1,4,April
+B-2026-0814,2026-04-09,Q2 2026,Line A,Night,Smartphone X1,Apex Components,PCB,1000,969,31,3.1,Soldering Issue,Major,6658.09,424.73,10,1,4,April
+B-2026-0842,2026-04-09,Q2 2026,Line C,Evening,Wireless Earbuds,Vertex Materials,Charging Port,1000,971,29,2.9,Camera Misalignment,Critical,6228.54,397.33,20,1,4,April
+B-2026-0557,2026-04-10,Q2 2026,Line A,Night,Smartphone X1,Vertex Materials,Display Module,1000,981,19,1.9,Cosmetic Damage,Critical,4080.77,260.32,18,1,4,April
+B-2026-0576,2026-04-10,Q2 2026,Line D,Evening,Smartwatch S2,Nova Electronics,PCB,1000,970,30,3.0,Soldering Issue,Minor,6443.31,411.03,17,1,4,April
+B-2026-0607,2026-04-10,Q2 2026,Line A,Morning,Wireless Earbuds,Nova Electronics,Camera Module,1000,963,37,3.7,Display Defect,Critical,7946.75,506.94,26,1,4,April
+B-2026-0614,2026-04-10,Q2 2026,Line B,Morning,Smartwatch S2,Orion Plastics,PCB,1000,945,55,5.5,Soldering Issue,Major,11812.74,753.55,28,2,4,April
+B-2026-0689,2026-04-10,Q2 2026,Line C,Night,Smartphone X1,Vertex Materials,Camera Module,1000,964,36,3.6,Charging Failure,Minor,7731.98,493.23,25,1,4,April
+B-2026-0778,2026-04-10,Q2 2026,Line B,Evening,Smartwatch S2,Nova Electronics,Battery Cell,1000,960,40,4.0,Soldering Issue,Minor,8591.09,548.04,18,1,4,April
+B-2026-0828,2026-04-10,Q2 2026,Line B,Evening,Smartphone X1,Apex Components,Battery Cell,1000,977,23,2.3,Cosmetic Damage,Critical,4939.87,315.12,23,1,4,April
+B-2026-0612,2026-04-11,Q2 2026,Line B,Morning,Wireless Earbuds,Nova Electronics,Display Module,1000,932,68,6.8,Soldering Issue,Critical,14604.85,931.67,33,2,4,April
+B-2026-0660,2026-04-11,Q2 2026,Line C,Night,Wireless Earbuds,Apex Components,Charging Port,1000,977,23,2.3,Display Defect,Minor,4939.87,315.12,16,1,4,April
+B-2026-0800,2026-04-11,Q2 2026,Line C,Night,Smartphone X1,Prime Circuits,Back Cover,1000,975,25,2.5,Display Defect,Minor,5369.43,342.52,21,1,4,April
+B-2026-0803,2026-04-11,Q2 2026,Line B,Morning,Smartphone X2,Orion Plastics,Display Module,1000,944,56,5.6,Battery Fault,Minor,12027.52,767.25,31,2,4,April
+B-2026-0879,2026-04-11,Q2 2026,Line B,Morning,Smartphone Lite,Vertex Materials,Display Module,1000,977,23,2.3,Battery Fault,Minor,4939.87,315.12,14,1,4,April
+B-2026-0897,2026-04-11,Q2 2026,Line A,Evening,Smartphone X2,Nova Electronics,PCB,1000,956,44,4.4,Camera Misalignment,Minor,9450.19,602.84,31,2,4,April
+B-2026-0711,2026-04-12,Q2 2026,Line A,Morning,Smartphone X1,Orion Plastics,Battery Cell,1000,990,10,1.0,Battery Fault,Minor,2147.77,137.01,14,0,4,April
+B-2026-0782,2026-04-12,Q2 2026,Line A,Evening,Wireless Earbuds,Orion Plastics,PCB,1000,974,26,2.6,Battery Fault,Major,5584.21,356.22,24,1,4,April
+B-2026-0811,2026-04-12,Q2 2026,Line C,Night,Smartphone X1,Prime Circuits,Display Module,1000,981,19,1.9,Display Defect,Minor,4080.77,260.32,17,1,4,April
+B-2026-0830,2026-04-12,Q2 2026,Line C,Evening,Smartphone X2,Prime Circuits,Display Module,1000,964,36,3.6,Display Defect,Critical,7731.98,493.23,23,1,4,April
+B-2026-0851,2026-04-12,Q2 2026,Line D,Evening,Smartphone Lite,Prime Circuits,Charging Port,1000,982,18,1.8,Charging Failure,Critical,3865.99,246.62,23,1,4,April
+B-2026-0478,2026-04-13,Q2 2026,Line A,Evening,Wireless Earbuds,Nova Electronics,Battery Cell,1000,966,34,3.4,Soldering Issue,Minor,7302.42,465.83,23,1,4,April
+B-2026-0506,2026-04-13,Q2 2026,Line C,Evening,Smartphone X1,Prime Circuits,Display Module,1000,982,18,1.8,Display Defect,Minor,3865.99,246.62,22,1,4,April
+B-2026-0610,2026-04-13,Q2 2026,Line C,Night,Smartphone Lite,Nova Electronics,Battery Cell,1000,964,36,3.6,Display Defect,Major,7731.98,493.23,18,1,4,April
+B-2026-0805,2026-04-14,Q2 2026,Line A,Night,Smartwatch S2,Orion Plastics,Back Cover,1000,959,41,4.1,Display Defect,Minor,8805.86,561.74,23,1,4,April
+B-2026-0832,2026-04-14,Q2 2026,Line A,Morning,Smartphone X1,Nova Electronics,Display Module,1000,968,32,3.2,Charging Failure,Major,6872.87,438.43,17,1,4,April
+B-2026-0856,2026-04-14,Q2 2026,Line D,Morning,Smartphone Lite,Orion Plastics,Battery Cell,1000,982,18,1.8,Battery Fault,Minor,3865.99,246.62,19,1,4,April
+B-2026-0874,2026-04-14,Q2 2026,Line C,Evening,Smartphone X2,Nova Electronics,Display Module,1000,975,25,2.5,Display Defect,Critical,5369.43,342.52,14,1,4,April
+B-2026-0877,2026-04-14,Q2 2026,Line A,Morning,Smartphone X1,Apex Components,Battery Cell,1000,984,16,1.6,PCB Failure,Minor,3436.43,219.22,16,1,4,April
+B-2026-0507,2026-04-15,Q2 2026,Line B,Evening,Smartphone Lite,Orion Plastics,Charging Port,1000,974,26,2.6,PCB Failure,Major,5584.21,356.22,19,1,4,April
+B-2026-0592,2026-04-15,Q2 2026,Line B,Evening,Smartphone X1,Nova Electronics,Display Module,1000,972,28,2.8,Battery Fault,Major,6013.76,383.63,17,1,4,April
+B-2026-0597,2026-04-15,Q2 2026,Line D,Night,Smartphone X1,Apex Components,Display Module,1000,973,27,2.7,Soldering Issue,Minor,5798.98,369.93,19,1,4,April
+B-2026-0812,2026-04-15,Q2 2026,Line C,Morning,Smartphone X2,Apex Components,Camera Module,1000,987,13,1.3,PCB Failure,Major,2792.1,178.11,12,0,4,April
+B-2026-0882,2026-04-15,Q2 2026,Line C,Night,Smartwatch S2,Apex Components,PCB,1000,954,46,4.6,Soldering Issue,Minor,9879.75,630.24,23,2,4,April
+B-2026-0896,2026-04-15,Q2 2026,Line D,Night,Smartwatch S2,Orion Plastics,Camera Module,1000,959,41,4.1,Display Defect,Minor,8805.86,561.74,17,1,4,April
+B-2026-0468,2026-04-16,Q2 2026,Line C,Night,Smartphone X2,Vertex Materials,Charging Port,1000,968,32,3.2,Cosmetic Damage,Major,6872.87,438.43,20,1,4,April
+B-2026-0500,2026-04-16,Q2 2026,Line B,Morning,Wireless Earbuds,Orion Plastics,Display Module,1000,957,43,4.3,Display Defect,Critical,9235.42,589.14,27,2,4,April
+B-2026-0536,2026-04-16,Q2 2026,Line B,Evening,Smartphone Lite,Vertex Materials,Battery Cell,1000,979,21,2.1,Battery Fault,Critical,4510.32,287.72,17,1,4,April
+B-2026-0670,2026-04-16,Q2 2026,Line C,Morning,Smartphone X2,Nova Electronics,PCB,1000,986,14,1.4,Display Defect,Major,3006.88,191.81,22,0,4,April
+B-2026-0524,2026-04-17,Q2 2026,Line D,Evening,Wireless Earbuds,Apex Components,Display Module,1000,977,23,2.3,Charging Failure,Major,4939.87,315.12,13,1,4,April
+B-2026-0543,2026-04-17,Q2 2026,Line A,Evening,Smartphone X2,Vertex Materials,Battery Cell,1000,979,21,2.1,Camera Misalignment,Minor,4510.32,287.72,16,1,4,April
+B-2026-0546,2026-04-17,Q2 2026,Line B,Evening,Smartphone X1,Nova Electronics,Display Module,1000,952,48,4.8,Cosmetic Damage,Minor,10309.3,657.65,26,2,4,April
+B-2026-0668,2026-04-17,Q2 2026,Line D,Night,Smartphone Lite,Apex Components,PCB,1000,983,17,1.7,PCB Failure,Major,3651.21,232.92,20,1,4,April
+B-2026-0515,2026-04-18,Q2 2026,Line C,Evening,Wireless Earbuds,Nova Electronics,PCB,1000,975,25,2.5,Soldering Issue,Major,5369.43,342.52,14,1,4,April
+B-2026-0731,2026-04-18,Q2 2026,Line B,Morning,Smartphone X2,Apex Components,Camera Module,1000,988,12,1.2,Cosmetic Damage,Major,2577.33,164.41,15,0,4,April
+B-2026-0813,2026-04-18,Q2 2026,Line B,Night,Smartphone X2,Apex Components,PCB,1000,954,46,4.6,Battery Fault,Critical,9879.75,630.24,13,2,4,April
+B-2026-0831,2026-04-18,Q2 2026,Line A,Evening,Smartphone X1,Prime Circuits,Camera Module,1000,979,21,2.1,PCB Failure,Major,4510.32,287.72,16,1,4,April
+B-2026-0544,2026-04-19,Q2 2026,Line B,Evening,Smartphone X2,Vertex Materials,Charging Port,1000,974,26,2.6,Camera Misalignment,Major,5584.21,356.22,16,1,4,April
+B-2026-0673,2026-04-19,Q2 2026,Line C,Night,Smartphone X2,Nova Electronics,PCB,1000,955,45,4.5,Soldering Issue,Critical,9664.97,616.54,19,2,4,April
+B-2026-0675,2026-04-19,Q2 2026,Line A,Evening,Smartphone X1,Prime Circuits,Charging Port,1000,974,26,2.6,Camera Misalignment,Minor,5584.21,356.22,15,1,4,April
+B-2026-0717,2026-04-19,Q2 2026,Line A,Morning,Smartphone X1,Prime Circuits,Charging Port,1000,989,11,1.1,Camera Misalignment,Minor,2362.55,150.71,6,0,4,April
+B-2026-0767,2026-04-19,Q2 2026,Line C,Evening,Smartphone Lite,Vertex Materials,Camera Module,1000,965,35,3.5,Charging Failure,Major,7517.2,479.53,26,1,4,April
+B-2026-0846,2026-04-19,Q2 2026,Line A,Night,Smartphone X2,Nova Electronics,Back Cover,1000,972,28,2.8,Charging Failure,Minor,6013.76,383.63,19,1,4,April
+B-2026-0537,2026-04-20,Q2 2026,Line D,Night,Wireless Earbuds,Nova Electronics,Camera Module,1000,946,54,5.4,Charging Failure,Major,11597.97,739.85,35,2,4,April
+B-2026-0595,2026-04-20,Q2 2026,Line B,Night,Smartphone X2,Apex Components,Display Module,1000,957,43,4.3,Display Defect,Critical,9235.42,589.14,27,2,4,April
+B-2026-0599,2026-04-20,Q2 2026,Line C,Evening,Smartwatch S2,Nova Electronics,Back Cover,1000,972,28,2.8,Soldering Issue,Minor,6013.76,383.63,15,1,4,April
+B-2026-0620,2026-04-20,Q2 2026,Line B,Evening,Wireless Earbuds,Nova Electronics,Camera Module,1000,946,54,5.4,Cosmetic Damage,Minor,11597.97,739.85,25,2,4,April
+B-2026-0740,2026-04-20,Q2 2026,Line A,Morning,Smartphone Lite,Prime Circuits,Battery Cell,1000,980,20,2.0,Camera Misalignment,Major,4295.54,274.02,1,1,4,April
+B-2026-0775,2026-04-20,Q2 2026,Line B,Evening,Wireless Earbuds,Nova Electronics,Camera Module,1000,951,49,4.9,Soldering Issue,Major,10524.08,671.35,22,2,4,April
+B-2026-0802,2026-04-20,Q2 2026,Line B,Night,Smartphone X1,Vertex Materials,Display Module,1000,982,18,1.8,Camera Misalignment,Minor,3865.99,246.62,12,1,4,April
+B-2026-0466,2026-04-21,Q2 2026,Line D,Morning,Smartphone X1,Prime Circuits,Charging Port,1000,973,27,2.7,PCB Failure,Major,5798.98,369.93,16,1,4,April
+B-2026-0482,2026-04-21,Q2 2026,Line A,Evening,Smartwatch S2,Prime Circuits,Display Module,1000,977,23,2.3,Display Defect,Minor,4939.87,315.12,21,1,4,April
+B-2026-0552,2026-04-21,Q2 2026,Line B,Night,Smartphone Lite,Vertex Materials,Battery Cell,1000,962,38,3.8,Cosmetic Damage,Major,8161.53,520.64,18,1,4,April
+B-2026-0617,2026-04-21,Q2 2026,Line D,Evening,Smartphone X1,Nova Electronics,Camera Module,1000,966,34,3.4,Cosmetic Damage,Critical,7302.42,465.83,25,1,4,April
+B-2026-0637,2026-04-21,Q2 2026,Line B,Evening,Smartphone X1,Nova Electronics,Display Module,1000,931,69,6.9,Battery Fault,Critical,14819.62,945.37,27,2,4,April
+B-2026-0706,2026-04-21,Q2 2026,Line D,Morning,Smartphone X2,Nova Electronics,Back Cover,1000,982,18,1.8,Battery Fault,Minor,3865.99,246.62,11,1,4,April
+B-2026-0712,2026-04-21,Q2 2026,Line C,Night,Smartphone X2,Vertex Materials,PCB,1000,970,30,3.0,Charging Failure,Major,6443.31,411.03,16,1,4,April
+B-2026-0789,2026-04-21,Q2 2026,Line B,Night,Smartphone X2,Nova Electronics,PCB,1000,946,54,5.4,Battery Fault,Critical,11597.97,739.85,31,2,4,April
+B-2026-0822,2026-04-21,Q2 2026,Line C,Morning,Smartphone X1,Apex Components,Camera Module,1000,974,26,2.6,Soldering Issue,Major,5584.21,356.22,15,1,4,April
+B-2026-0623,2026-04-22,Q2 2026,Line B,Night,Smartphone X1,Nova Electronics,Battery Cell,1000,938,62,6.2,PCB Failure,Minor,13316.18,849.46,27,2,4,April
+B-2026-0744,2026-04-22,Q2 2026,Line B,Evening,Smartphone X2,Nova Electronics,PCB,1000,971,29,2.9,Soldering Issue,Major,6228.54,397.33,19,1,4,April
+B-2026-0474,2026-04-23,Q2 2026,Line D,Night,Wireless Earbuds,Nova Electronics,Camera Module,1000,979,21,2.1,Display Defect,Major,4510.32,287.72,19,1,4,April
+B-2026-0476,2026-04-23,Q2 2026,Line A,Morning,Wireless Earbuds,Nova Electronics,Camera Module,1000,974,26,2.6,Charging Failure,Major,5584.21,356.22,13,1,4,April
+B-2026-0495,2026-04-23,Q2 2026,Line A,Night,Smartphone X2,Nova Electronics,Back Cover,1000,969,31,3.1,Soldering Issue,Critical,6658.09,424.73,20,1,4,April
+B-2026-0662,2026-04-23,Q2 2026,Line D,Evening,Wireless Earbuds,Nova Electronics,Camera Module,1000,981,19,1.9,Charging Failure,Major,4080.77,260.32,15,1,4,April
+B-2026-0705,2026-04-23,Q2 2026,Line B,Morning,Smartphone X2,Nova Electronics,Display Module,1000,963,37,3.7,Display Defect,Major,7946.75,506.94,30,1,4,April
+B-2026-0738,2026-04-23,Q2 2026,Line C,Night,Smartphone Lite,Prime Circuits,Battery Cell,1000,972,28,2.8,Charging Failure,Minor,6013.76,383.63,17,1,4,April
+B-2026-0798,2026-04-23,Q2 2026,Line C,Night,Smartphone X2,Orion Plastics,Back Cover,1000,984,16,1.6,Battery Fault,Major,3436.43,219.22,12,1,4,April
+B-2026-0884,2026-04-23,Q2 2026,Line C,Night,Wireless Earbuds,Orion Plastics,Battery Cell,1000,979,21,2.1,PCB Failure,Minor,4510.32,287.72,19,1,4,April
+B-2026-0501,2026-04-24,Q2 2026,Line C,Evening,Wireless Earbuds,Nova Electronics,Charging Port,1000,945,55,5.5,Battery Fault,Minor,11812.74,753.55,22,2,4,April
+B-2026-0527,2026-04-24,Q2 2026,Line C,Evening,Smartphone X1,Prime Circuits,Display Module,1000,981,19,1.9,Display Defect,Minor,4080.77,260.32,13,1,4,April
+B-2026-0608,2026-04-24,Q2 2026,Line C,Evening,Smartphone X1,Vertex Materials,Charging Port,1000,982,18,1.8,Battery Fault,Major,3865.99,246.62,22,1,4,April
+B-2026-0687,2026-04-24,Q2 2026,Line D,Evening,Smartphone X2,Prime Circuits,Display Module,1000,981,19,1.9,Battery Fault,Minor,4080.77,260.32,19,1,4,April
+B-2026-0885,2026-04-24,Q2 2026,Line C,Night,Smartphone X1,Nova Electronics,PCB,1000,973,27,2.7,Charging Failure,Minor,5798.98,369.93,20,1,4,April
+B-2026-0520,2026-04-25,Q2 2026,Line C,Night,Smartphone X1,Orion Plastics,PCB,1000,965,35,3.5,Soldering Issue,Minor,7517.2,479.53,24,1,4,April
+B-2026-0726,2026-04-25,Q2 2026,Line C,Morning,Smartphone X1,Nova Electronics,Battery Cell,1000,979,21,2.1,Cosmetic Damage,Minor,4510.32,287.72,16,1,4,April
+B-2026-0761,2026-04-25,Q2 2026,Line A,Morning,Smartphone X2,Apex Components,Battery Cell,1000,982,18,1.8,Display Defect,Minor,3865.99,246.62,13,1,4,April
+B-2026-0804,2026-04-25,Q2 2026,Line B,Night,Smartphone X2,Vertex Materials,Camera Module,1000,974,26,2.6,Soldering Issue,Major,5584.21,356.22,19,1,4,April
+B-2026-0591,2026-04-26,Q2 2026,Line B,Night,Wireless Earbuds,Apex Components,PCB,1000,968,32,3.2,Charging Failure,Major,6872.87,438.43,32,1,4,April
+B-2026-0661,2026-04-26,Q2 2026,Line C,Night,Smartphone X1,Nova Electronics,Camera Module,1000,980,20,2.0,Battery Fault,Minor,4295.54,274.02,18,1,4,April
+B-2026-0684,2026-04-26,Q2 2026,Line D,Morning,Smartphone X1,Nova Electronics,Display Module,1000,962,38,3.8,Display Defect,Minor,8161.53,520.64,27,1,4,April
+B-2026-0753,2026-04-26,Q2 2026,Line B,Evening,Wireless Earbuds,Nova Electronics,Display Module,1000,955,45,4.5,Camera Misalignment,Minor,9664.97,616.54,27,2,4,April
+B-2026-0889,2026-04-26,Q2 2026,Line C,Morning,Smartwatch S2,Prime Circuits,Display Module,1000,978,22,2.2,Camera Misalignment,Major,4725.1,301.42,10,1,4,April
+B-2026-0692,2026-04-27,Q2 2026,Line A,Evening,Smartphone X2,Nova Electronics,Battery Cell,1000,956,44,4.4,Camera Misalignment,Minor,9450.19,602.84,23,2,4,April
+B-2026-0475,2026-04-28,Q2 2026,Line D,Night,Smartphone X1,Nova Electronics,Display Module,1000,971,29,2.9,Camera Misalignment,Minor,6228.54,397.33,22,1,4,April
+B-2026-0514,2026-04-28,Q2 2026,Line A,Morning,Smartphone Lite,Orion Plastics,Battery Cell,1000,985,15,1.5,Battery Fault,Major,3221.66,205.51,19,1,4,April
+B-2026-0533,2026-04-28,Q2 2026,Line A,Night,Smartphone Lite,Orion Plastics,Camera Module,1000,982,18,1.8,Soldering Issue,Minor,3865.99,246.62,17,1,4,April
+B-2026-0593,2026-04-28,Q2 2026,Line A,Morning,Smartphone X2,Apex Components,Battery Cell,1000,982,18,1.8,Battery Fault,Minor,3865.99,246.62,17,1,4,April
+B-2026-0787,2026-04-28,Q2 2026,Line C,Night,Smartphone Lite,Nova Electronics,Back Cover,1000,973,27,2.7,Display Defect,Minor,5798.98,369.93,16,1,4,April
+B-2026-0855,2026-04-28,Q2 2026,Line B,Night,Wireless Earbuds,Nova Electronics,Display Module,1000,926,74,7.4,Cosmetic Damage,Minor,15893.51,1013.87,42,3,4,April
+B-2026-0863,2026-04-28,Q2 2026,Line D,Morning,Smartwatch S2,Prime Circuits,PCB,1000,984,16,1.6,Camera Misalignment,Critical,3436.43,219.22,12,1,4,April
+B-2026-0465,2026-04-29,Q2 2026,Line A,Morning,Wireless Earbuds,Nova Electronics,Camera Module,1000,984,16,1.6,Soldering Issue,Minor,3436.43,219.22,19,1,4,April
+B-2026-0505,2026-04-29,Q2 2026,Line D,Night,Smartphone X1,Nova Electronics,Battery Cell,1000,947,53,5.3,Cosmetic Damage,Major,11383.19,726.15,33,2,4,April
+B-2026-0578,2026-04-29,Q2 2026,Line C,Morning,Smartphone X1,Orion Plastics,Display Module,1000,971,29,2.9,Cosmetic Damage,Major,6228.54,397.33,23,1,4,April
+B-2026-0619,2026-04-29,Q2 2026,Line D,Morning,Smartphone X2,Nova Electronics,PCB,1000,947,53,5.3,Display Defect,Minor,11383.19,726.15,22,2,4,April
+B-2026-0755,2026-04-29,Q2 2026,Line B,Morning,Smartwatch S2,Orion Plastics,Display Module,1000,960,40,4.0,Display Defect,Minor,8591.09,548.04,21,1,4,April
+B-2026-0776,2026-04-29,Q2 2026,Line D,Night,Smartphone X2,Nova Electronics,Back Cover,1000,970,30,3.0,Charging Failure,Critical,6443.31,411.03,25,1,4,April
+B-2026-0815,2026-04-29,Q2 2026,Line B,Evening,Smartphone X1,Nova Electronics,Charging Port,1000,935,65,6.5,Charging Failure,Minor,13960.52,890.56,31,2,4,April
+B-2026-0817,2026-04-29,Q2 2026,Line C,Morning,Smartphone Lite,Prime Circuits,PCB,1000,977,23,2.3,Cosmetic Damage,Minor,4939.87,315.12,13,1,4,April
+B-2026-0664,2026-04-30,Q2 2026,Line C,Night,Smartphone Lite,Nova Electronics,Camera Module,1000,961,39,3.9,Soldering Issue,Minor,8376.31,534.34,24,1,4,April
+B-2026-0758,2026-04-30,Q2 2026,Line B,Evening,Smartphone X1,Nova Electronics,Battery Cell,1000,929,71,7.1,Display Defect,Minor,15249.18,972.77,37,3,4,April
+B-2026-0818,2026-04-30,Q2 2026,Line C,Night,Smartwatch S2,Vertex Materials,PCB,1000,982,18,1.8,Soldering Issue,Major,3865.99,246.62,19,1,4,April
+B-2026-0483,2026-05-01,Q2 2026,Line A,Morning,Smartwatch S2,Nova Electronics,PCB,1000,976,24,2.4,Soldering Issue,Major,5154.65,328.82,19,1,5,May
+B-2026-0518,2026-05-01,Q2 2026,Line B,Morning,Smartphone X1,Vertex Materials,Back Cover,1000,971,29,2.9,Charging Failure,Critical,6228.54,397.33,17,1,5,May
+B-2026-0651,2026-05-01,Q2 2026,Line B,Evening,Smartphone X2,Orion Plastics,Display Module,1000,978,22,2.2,Cosmetic Damage,Minor,4725.1,301.42,12,1,5,May
+B-2026-0807,2026-05-01,Q2 2026,Line A,Night,Smartphone X2,Apex Components,PCB,1000,979,21,2.1,Battery Fault,Minor,4510.32,287.72,9,1,5,May
+B-2026-0821,2026-05-01,Q2 2026,Line D,Night,Smartphone X1,Vertex Materials,Battery Cell,1000,974,26,2.6,Charging Failure,Minor,5584.21,356.22,23,1,5,May
+B-2026-0881,2026-05-01,Q2 2026,Line B,Morning,Wireless Earbuds,Apex Components,Back Cover,1000,954,46,4.6,Soldering Issue,Minor,9879.75,630.24,18,2,5,May
+B-2026-0618,2026-05-02,Q2 2026,Line D,Night,Smartphone X2,Apex Components,Charging Port,1000,963,37,3.7,Display Defect,Minor,7946.75,506.94,28,1,5,May
+B-2026-0467,2026-05-03,Q2 2026,Line B,Night,Smartwatch S2,Vertex Materials,PCB,1000,954,46,4.6,Soldering Issue,Critical,9879.75,630.24,27,2,5,May
+B-2026-0496,2026-05-03,Q2 2026,Line B,Night,Smartphone Lite,Nova Electronics,PCB,1000,946,54,5.4,PCB Failure,Minor,11597.97,739.85,24,2,5,May
+B-2026-0540,2026-05-03,Q2 2026,Line B,Night,Wireless Earbuds,Nova Electronics,Charging Port,1000,941,59,5.9,Soldering Issue,Critical,12671.85,808.36,30,2,5,May
+B-2026-0602,2026-05-03,Q2 2026,Line B,Morning,Smartphone X2,Apex Components,Display Module,1000,957,43,4.3,Display Defect,Minor,9235.42,589.14,29,2,5,May
+B-2026-0646,2026-05-03,Q2 2026,Line A,Night,Smartphone X2,Nova Electronics,Camera Module,1000,971,29,2.9,Charging Failure,Major,6228.54,397.33,13,1,5,May
+B-2026-0721,2026-05-03,Q2 2026,Line B,Night,Wireless Earbuds,Nova Electronics,Battery Cell,1000,960,40,4.0,Battery Fault,Critical,8591.09,548.04,14,1,5,May
+B-2026-0728,2026-05-04,Q2 2026,Line D,Evening,Smartphone Lite,Vertex Materials,Display Module,1000,978,22,2.2,Display Defect,Major,4725.1,301.42,19,1,5,May
+B-2026-0741,2026-05-04,Q2 2026,Line C,Evening,Smartphone Lite,Nova Electronics,Display Module,1000,976,24,2.4,Display Defect,Critical,5154.65,328.82,15,1,5,May
+B-2026-0733,2026-05-05,Q2 2026,Line A,Evening,Smartphone X1,Prime Circuits,Back Cover,1000,985,15,1.5,Battery Fault,Minor,3221.66,205.51,13,1,5,May
+B-2026-0750,2026-05-05,Q2 2026,Line A,Night,Smartphone Lite,Orion Plastics,PCB,1000,969,31,3.1,Soldering Issue,Major,6658.09,424.73,12,1,5,May
+B-2026-0752,2026-05-05,Q2 2026,Line C,Evening,Smartphone X1,Vertex Materials,PCB,1000,975,25,2.5,Soldering Issue,Critical,5369.43,342.52,15,1,5,May
+B-2026-0852,2026-05-05,Q2 2026,Line B,Night,Wireless Earbuds,Vertex Materials,Display Module,1000,975,25,2.5,Battery Fault,Major,5369.43,342.52,10,1,5,May
+B-2026-0860,2026-05-05,Q2 2026,Line B,Evening,Smartphone X1,Apex Components,Battery Cell,1000,981,19,1.9,Display Defect,Major,4080.77,260.32,21,1,5,May
+B-2026-0456,2026-05-06,Q2 2026,Line C,Morning,Smartphone Lite,Nova Electronics,Back Cover,1000,981,19,1.9,Camera Misalignment,Major,4080.77,260.32,14,1,5,May
+B-2026-0508,2026-05-06,Q2 2026,Line A,Night,Smartphone X2,Prime Circuits,Display Module,1000,983,17,1.7,Display Defect,Critical,3651.21,232.92,18,1,5,May
+B-2026-0630,2026-05-06,Q2 2026,Line C,Morning,Smartphone X1,Vertex Materials,PCB,1000,977,23,2.3,Soldering Issue,Minor,4939.87,315.12,17,1,5,May
+B-2026-0843,2026-05-06,Q2 2026,Line A,Evening,Smartphone Lite,Apex Components,Charging Port,1000,987,13,1.3,Charging Failure,Major,2792.1,178.11,13,0,5,May
+B-2026-0869,2026-05-06,Q2 2026,Line A,Morning,Smartphone Lite,Vertex Materials,Display Module,1000,962,38,3.8,Camera Misalignment,Critical,8161.53,520.64,30,1,5,May
+B-2026-0487,2026-05-07,Q2 2026,Line D,Morning,Smartphone X2,Apex Components,Display Module,1000,957,43,4.3,Battery Fault,Minor,9235.42,589.14,29,2,5,May
+B-2026-0561,2026-05-07,Q2 2026,Line C,Night,Smartphone Lite,Nova Electronics,Display Module,1000,966,34,3.4,Display Defect,Minor,7302.42,465.83,30,1,5,May
+B-2026-0806,2026-05-07,Q2 2026,Line C,Night,Smartphone Lite,Prime Circuits,Camera Module,1000,985,15,1.5,Display Defect,Minor,3221.66,205.51,6,1,5,May
+B-2026-0827,2026-05-07,Q2 2026,Line B,Evening,Smartphone X2,Prime Circuits,Camera Module,1000,974,26,2.6,Battery Fault,Minor,5584.21,356.22,14,1,5,May
+B-2026-0845,2026-05-07,Q2 2026,Line B,Night,Smartphone Lite,Prime Circuits,PCB,1000,967,33,3.3,Soldering Issue,Major,7087.65,452.13,22,1,5,May
+B-2026-0498,2026-05-08,Q2 2026,Line A,Night,Smartphone X2,Apex Components,PCB,1000,970,30,3.0,Soldering Issue,Minor,6443.31,411.03,20,1,5,May
+B-2026-0757,2026-05-08,Q2 2026,Line A,Morning,Smartphone X1,Vertex Materials,Battery Cell,1000,979,21,2.1,Battery Fault,Critical,4510.32,287.72,13,1,5,May
+B-2026-0772,2026-05-08,Q2 2026,Line B,Morning,Smartphone Lite,Apex Components,Battery Cell,1000,972,28,2.8,Camera Misalignment,Minor,6013.76,383.63,16,1,5,May
+B-2026-0779,2026-05-08,Q2 2026,Line B,Night,Smartphone Lite,Nova Electronics,PCB,1000,963,37,3.7,Camera Misalignment,Minor,7946.75,506.94,27,1,5,May
+B-2026-0780,2026-05-08,Q2 2026,Line A,Morning,Wireless Earbuds,Vertex Materials,Charging Port,1000,966,34,3.4,Display Defect,Minor,7302.42,465.83,17,1,5,May
+B-2026-0784,2026-05-08,Q2 2026,Line C,Evening,Wireless Earbuds,Nova Electronics,Camera Module,1000,980,20,2.0,Soldering Issue,Minor,4295.54,274.02,8,1,5,May
+B-2026-0823,2026-05-08,Q2 2026,Line B,Night,Smartphone X1,Orion Plastics,Display Module,1000,951,49,4.9,Soldering Issue,Major,10524.08,671.35,22,2,5,May
+B-2026-0867,2026-05-08,Q2 2026,Line C,Evening,Smartphone X1,Prime Circuits,Battery Cell,1000,969,31,3.1,Cosmetic Damage,Major,6658.09,424.73,17,1,5,May
+B-2026-0489,2026-05-09,Q2 2026,Line C,Morning,Smartphone X1,Nova Electronics,Battery Cell,1000,974,26,2.6,Battery Fault,Major,5584.21,356.22,20,1,5,May
+B-2026-0499,2026-05-09,Q2 2026,Line D,Evening,Smartphone X1,Apex Components,Camera Module,1000,981,19,1.9,PCB Failure,Major,4080.77,260.32,19,1,5,May
+B-2026-0677,2026-05-09,Q2 2026,Line C,Morning,Smartphone X2,Vertex Materials,Charging Port,1000,990,10,1.0,PCB Failure,Critical,2147.77,137.01,10,0,5,May
+B-2026-0850,2026-05-09,Q2 2026,Line C,Night,Smartphone X2,Nova Electronics,Charging Port,1000,971,29,2.9,Battery Fault,Minor,6228.54,397.33,26,1,5,May
+B-2026-0857,2026-05-09,Q2 2026,Line B,Night,Smartphone X2,Apex Components,Battery Cell,1000,968,32,3.2,Charging Failure,Minor,6872.87,438.43,21,1,5,May
+B-2026-0571,2026-05-10,Q2 2026,Line D,Night,Wireless Earbuds,Orion Plastics,Display Module,1000,961,39,3.9,Display Defect,Major,8376.31,534.34,14,1,5,May
+B-2026-0688,2026-05-10,Q2 2026,Line A,Evening,Smartphone Lite,Nova Electronics,Camera Module,1000,982,18,1.8,Camera Misalignment,Major,3865.99,246.62,9,1,5,May
+B-2026-0734,2026-05-10,Q2 2026,Line A,Night,Smartphone X2,Orion Plastics,Display Module,1000,983,17,1.7,Display Defect,Major,3651.21,232.92,18,1,5,May
+B-2026-0736,2026-05-10,Q2 2026,Line B,Morning,Smartphone X1,Nova Electronics,Back Cover,1000,956,44,4.4,Cosmetic Damage,Minor,9450.19,602.84,31,2,5,May
+B-2026-0754,2026-05-10,Q2 2026,Line C,Morning,Smartphone Lite,Prime Circuits,Camera Module,1000,984,16,1.6,Charging Failure,Major,3436.43,219.22,9,1,5,May
+B-2026-0766,2026-05-10,Q2 2026,Line D,Morning,Smartwatch S2,Nova Electronics,Display Module,1000,963,37,3.7,Display Defect,Major,7946.75,506.94,21,1,5,May
+B-2026-0797,2026-05-10,Q2 2026,Line C,Evening,Smartphone Lite,Prime Circuits,PCB,1000,984,16,1.6,Display Defect,Major,3436.43,219.22,13,1,5,May
+B-2026-0853,2026-05-10,Q2 2026,Line D,Morning,Smartphone X2,Nova Electronics,Back Cover,1000,966,34,3.4,Battery Fault,Major,7302.42,465.83,18,1,5,May
+B-2026-0584,2026-05-11,Q2 2026,Line B,Night,Smartwatch S2,Apex Components,Display Module,1000,963,37,3.7,Soldering Issue,Critical,7946.75,506.94,18,1,5,May
+B-2026-0679,2026-05-11,Q2 2026,Line A,Morning,Smartphone X1,Nova Electronics,Battery Cell,1000,981,19,1.9,Charging Failure,Minor,4080.77,260.32,13,1,5,May
+B-2026-0522,2026-05-12,Q2 2026,Line C,Night,Smartphone X2,Nova Electronics,PCB,1000,960,40,4.0,Cosmetic Damage,Minor,8591.09,548.04,17,1,5,May
+B-2026-0629,2026-05-12,Q2 2026,Line C,Evening,Smartphone Lite,Nova Electronics,Camera Module,1000,974,26,2.6,Cosmetic Damage,Major,5584.21,356.22,13,1,5,May
+B-2026-0635,2026-05-12,Q2 2026,Line D,Evening,Smartphone Lite,Vertex Materials,Charging Port,1000,976,24,2.4,Cosmetic Damage,Minor,5154.65,328.82,19,1,5,May
+B-2026-0657,2026-05-12,Q2 2026,Line D,Night,Smartphone X1,Nova Electronics,Camera Module,1000,963,37,3.7,Battery Fault,Minor,7946.75,506.94,20,1,5,May
+B-2026-0714,2026-05-12,Q2 2026,Line A,Night,Smartphone Lite,Apex Components,Battery Cell,1000,980,20,2.0,Charging Failure,Minor,4295.54,274.02,15,1,5,May
+B-2026-0770,2026-05-12,Q2 2026,Line A,Night,Smartwatch S2,Nova Electronics,Camera Module,1000,978,22,2.2,Battery Fault,Minor,4725.1,301.42,15,1,5,May
+B-2026-0794,2026-05-12,Q2 2026,Line D,Night,Wireless Earbuds,Vertex Materials,Camera Module,1000,972,28,2.8,Cosmetic Damage,Critical,6013.76,383.63,21,1,5,May
+B-2026-0880,2026-05-12,Q2 2026,Line B,Morning,Smartphone X1,Prime Circuits,PCB,1000,970,30,3.0,Charging Failure,Critical,6443.31,411.03,18,1,5,May
+B-2026-0462,2026-05-13,Q2 2026,Line B,Evening,Smartphone X1,Prime Circuits,Battery Cell,1000,983,17,1.7,Battery Fault,Major,3651.21,232.92,8,1,5,May
+B-2026-0704,2026-05-13,Q2 2026,Line A,Night,Smartphone X1,Apex Components,PCB,1000,978,22,2.2,Soldering Issue,Major,4725.1,301.42,20,1,5,May
+B-2026-0716,2026-05-13,Q2 2026,Line B,Morning,Smartphone X1,Apex Components,PCB,1000,972,28,2.8,Soldering Issue,Minor,6013.76,383.63,18,1,5,May
+B-2026-0763,2026-05-13,Q2 2026,Line B,Night,Smartphone Lite,Prime Circuits,Battery Cell,1000,969,31,3.1,Charging Failure,Major,6658.09,424.73,12,1,5,May
+B-2026-0819,2026-05-13,Q2 2026,Line B,Evening,Smartphone X2,Prime Circuits,Back Cover,1000,974,26,2.6,Charging Failure,Minor,5584.21,356.22,15,1,5,May
+B-2026-0541,2026-05-14,Q2 2026,Line C,Night,Smartphone X2,Nova Electronics,Display Module,1000,956,44,4.4,Battery Fault,Major,9450.19,602.84,34,2,5,May
+B-2026-0611,2026-05-14,Q2 2026,Line B,Night,Smartphone X1,Apex Components,Display Module,1000,953,47,4.7,Soldering Issue,Minor,10094.53,643.95,36,2,5,May
+B-2026-0681,2026-05-14,Q2 2026,Line B,Morning,Wireless Earbuds,Prime Circuits,Display Module,1000,970,30,3.0,Camera Misalignment,Minor,6443.31,411.03,1,1,5,May
+B-2026-0859,2026-05-14,Q2 2026,Line B,Morning,Smartwatch S2,Prime Circuits,PCB,1000,959,41,4.1,Display Defect,Critical,8805.86,561.74,29,1,5,May
+B-2026-0654,2026-05-15,Q2 2026,Line C,Night,Smartwatch S2,Nova Electronics,PCB,1000,954,46,4.6,Battery Fault,Minor,9879.75,630.24,21,2,5,May
+B-2026-0725,2026-05-15,Q2 2026,Line D,Night,Smartphone X1,Orion Plastics,Display Module,1000,973,27,2.7,Display Defect,Minor,5798.98,369.93,19,1,5,May
+B-2026-0825,2026-05-15,Q2 2026,Line A,Morning,Smartphone X1,Apex Components,Camera Module,1000,974,26,2.6,Cosmetic Damage,Major,5584.21,356.22,17,1,5,May
+B-2026-0484,2026-05-16,Q2 2026,Line B,Evening,Wireless Earbuds,Prime Circuits,Camera Module,1000,973,27,2.7,Soldering Issue,Major,5798.98,369.93,19,1,5,May
+B-2026-0548,2026-05-16,Q2 2026,Line B,Evening,Smartphone X1,Nova Electronics,Charging Port,1000,973,27,2.7,Display Defect,Minor,5798.98,369.93,18,1,5,May
+B-2026-0463,2026-05-17,Q2 2026,Line A,Night,Smartphone Lite,Apex Components,Display Module,1000,971,29,2.9,Display Defect,Major,6228.54,397.33,22,1,5,May
+B-2026-0492,2026-05-17,Q2 2026,Line B,Evening,Smartphone X1,Vertex Materials,Back Cover,1000,971,29,2.9,Battery Fault,Minor,6228.54,397.33,27,1,5,May
+B-2026-0565,2026-05-17,Q2 2026,Line C,Evening,Smartphone X1,Apex Components,Back Cover,1000,981,19,1.9,Camera Misalignment,Major,4080.77,260.32,16,1,5,May
+B-2026-0583,2026-05-17,Q2 2026,Line A,Night,Wireless Earbuds,Orion Plastics,Battery Cell,1000,971,29,2.9,PCB Failure,Major,6228.54,397.33,20,1,5,May
+B-2026-0606,2026-05-17,Q2 2026,Line B,Morning,Smartphone Lite,Apex Components,Display Module,1000,956,44,4.4,Charging Failure,Minor,9450.19,602.84,22,2,5,May
+B-2026-0485,2026-05-18,Q2 2026,Line D,Morning,Smartphone Lite,Apex Components,Battery Cell,1000,979,21,2.1,PCB Failure,Major,4510.32,287.72,14,1,5,May
+B-2026-0491,2026-05-18,Q2 2026,Line B,Morning,Smartphone Lite,Nova Electronics,Display Module,1000,960,40,4.0,Charging Failure,Minor,8591.09,548.04,23,1,5,May
+B-2026-0509,2026-05-18,Q2 2026,Line C,Morning,Smartphone X1,Nova Electronics,Battery Cell,1000,978,22,2.2,Soldering Issue,Minor,4725.1,301.42,20,1,5,May
+B-2026-0567,2026-05-18,Q2 2026,Line D,Morning,Wireless Earbuds,Nova Electronics,PCB,1000,974,26,2.6,Battery Fault,Major,5584.21,356.22,10,1,5,May
+B-2026-0570,2026-05-18,Q2 2026,Line C,Morning,Wireless Earbuds,Nova Electronics,Battery Cell,1000,965,35,3.5,Soldering Issue,Minor,7517.2,479.53,19,1,5,May
+B-2026-0683,2026-05-18,Q2 2026,Line A,Morning,Smartphone X2,Orion Plastics,Back Cover,1000,985,15,1.5,Battery Fault,Minor,3221.66,205.51,13,1,5,May
+B-2026-0709,2026-05-18,Q2 2026,Line A,Evening,Smartphone X1,Nova Electronics,Battery Cell,1000,971,29,2.9,Cosmetic Damage,Major,6228.54,397.33,17,1,5,May
+B-2026-0727,2026-05-18,Q2 2026,Line D,Morning,Smartphone X2,Vertex Materials,Display Module,1000,977,23,2.3,Camera Misalignment,Major,4939.87,315.12,19,1,5,May
+B-2026-0774,2026-05-18,Q2 2026,Line D,Morning,Smartwatch S2,Nova Electronics,Display Module,1000,974,26,2.6,Soldering Issue,Major,5584.21,356.22,10,1,5,May
+B-2026-0777,2026-05-18,Q2 2026,Line B,Morning,Wireless Earbuds,Vertex Materials,Camera Module,1000,977,23,2.3,PCB Failure,Minor,4939.87,315.12,17,1,5,May
+B-2026-0875,2026-05-18,Q2 2026,Line B,Morning,Smartphone Lite,Prime Circuits,Charging Port,1000,984,16,1.6,Battery Fault,Minor,3436.43,219.22,23,1,5,May
+B-2026-0454,2026-05-19,Q2 2026,Line B,Evening,Smartwatch S2,Orion Plastics,Display Module,1000,973,27,2.7,Display Defect,Major,5798.98,369.93,16,1,5,May
+B-2026-0526,2026-05-19,Q2 2026,Line C,Night,Smartphone X1,Apex Components,Back Cover,1000,974,26,2.6,PCB Failure,Minor,5584.21,356.22,10,1,5,May
+B-2026-0535,2026-05-19,Q2 2026,Line C,Night,Wireless Earbuds,Prime Circuits,Battery Cell,1000,980,20,2.0,Cosmetic Damage,Minor,4295.54,274.02,13,1,5,May
+B-2026-0555,2026-05-19,Q2 2026,Line B,Evening,Smartphone Lite,Orion Plastics,Display Module,1000,972,28,2.8,Display Defect,Minor,6013.76,383.63,28,1,5,May
+B-2026-0609,2026-05-19,Q2 2026,Line C,Morning,Smartphone X2,Nova Electronics,Display Module,1000,970,30,3.0,PCB Failure,Major,6443.31,411.03,15,1,5,May
+B-2026-0643,2026-05-19,Q2 2026,Line C,Evening,Smartphone X2,Nova Electronics,PCB,1000,969,31,3.1,Camera Misalignment,Major,6658.09,424.73,27,1,5,May
+B-2026-0647,2026-05-19,Q2 2026,Line B,Morning,Smartphone Lite,Nova Electronics,Battery Cell,1000,958,42,4.2,Charging Failure,Minor,9020.64,575.44,17,1,5,May
+B-2026-0759,2026-05-19,Q2 2026,Line A,Evening,Smartphone X1,Vertex Materials,Back Cover,1000,971,29,2.9,Camera Misalignment,Minor,6228.54,397.33,21,1,5,May
+B-2026-0808,2026-05-19,Q2 2026,Line B,Evening,Smartphone X2,Prime Circuits,Display Module,1000,983,17,1.7,Display Defect,Major,3651.21,232.92,10,1,5,May
+B-2026-0809,2026-05-19,Q2 2026,Line A,Evening,Smartphone Lite,Nova Electronics,PCB,1000,967,33,3.3,Display Defect,Major,7087.65,452.13,9,1,5,May
+B-2026-0876,2026-05-19,Q2 2026,Line A,Morning,Smartphone X1,Nova Electronics,Charging Port,1000,961,39,3.9,Display Defect,Critical,8376.31,534.34,24,1,5,May
+B-2026-0626,2026-05-20,Q2 2026,Line D,Night,Smartphone Lite,Prime Circuits,Back Cover,1000,974,26,2.6,Soldering Issue,Minor,5584.21,356.22,15,1,5,May
+B-2026-0631,2026-05-20,Q2 2026,Line C,Night,Wireless Earbuds,Nova Electronics,Battery Cell,1000,941,59,5.9,PCB Failure,Major,12671.85,808.36,29,2,5,May
+B-2026-0715,2026-05-20,Q2 2026,Line B,Evening,Smartphone X2,Nova Electronics,Display Module,1000,954,46,4.6,Cosmetic Damage,Minor,9879.75,630.24,32,2,5,May
+B-2026-0735,2026-05-20,Q2 2026,Line A,Morning,Smartphone Lite,Vertex Materials,Battery Cell,1000,982,18,1.8,Camera Misalignment,Minor,3865.99,246.62,15,1,5,May
+B-2026-0820,2026-05-20,Q2 2026,Line B,Morning,Smartphone Lite,Nova Electronics,Charging Port,1000,966,34,3.4,Cosmetic Damage,Major,7302.42,465.83,20,1,5,May
+B-2026-0839,2026-05-20,Q2 2026,Line C,Morning,Smartphone X2,Apex Components,PCB,1000,977,23,2.3,Soldering Issue,Major,4939.87,315.12,8,1,5,May
+B-2026-0459,2026-05-21,Q2 2026,Line D,Evening,Smartphone X2,Nova Electronics,Camera Module,1000,960,40,4.0,Cosmetic Damage,Minor,8591.09,548.04,20,1,5,May
+B-2026-0469,2026-05-21,Q2 2026,Line A,Morning,Smartphone Lite,Vertex Materials,Charging Port,1000,977,23,2.3,Soldering Issue,Major,4939.87,315.12,20,1,5,May
+B-2026-0490,2026-05-21,Q2 2026,Line B,Morning,Smartphone Lite,Orion Plastics,Display Module,1000,946,54,5.4,Display Defect,Minor,11597.97,739.85,27,2,5,May
+B-2026-0516,2026-05-21,Q2 2026,Line C,Morning,Smartphone X2,Apex Components,Battery Cell,1000,971,29,2.9,Soldering Issue,Minor,6228.54,397.33,13,1,5,May
+B-2026-0519,2026-05-21,Q2 2026,Line B,Evening,Smartphone X2,Vertex Materials,Camera Module,1000,975,25,2.5,Cosmetic Damage,Minor,5369.43,342.52,18,1,5,May
+B-2026-0605,2026-05-21,Q2 2026,Line B,Evening,Smartwatch S2,Vertex Materials,PCB,1000,955,45,4.5,Cosmetic Damage,Major,9664.97,616.54,20,2,5,May
+B-2026-0682,2026-05-21,Q2 2026,Line A,Morning,Smartphone X1,Nova Electronics,Display Module,1000,969,31,3.1,Display Defect,Minor,6658.09,424.73,19,1,5,May
+B-2026-0786,2026-05-21,Q2 2026,Line A,Night,Smartphone X1,Vertex Materials,Back Cover,1000,969,31,3.1,Soldering Issue,Critical,6658.09,424.73,21,1,5,May
+B-2026-0816,2026-05-21,Q2 2026,Line B,Morning,Smartphone Lite,Apex Components,Back Cover,1000,977,23,2.3,Display Defect,Minor,4939.87,315.12,26,1,5,May
+B-2026-0893,2026-05-21,Q2 2026,Line C,Morning,Smartphone Lite,Prime Circuits,Display Module,1000,974,26,2.6,Display Defect,Critical,5584.21,356.22,21,1,5,May
+B-2026-0559,2026-05-22,Q2 2026,Line B,Evening,Smartwatch S2,Apex Components,Battery Cell,1000,970,30,3.0,Soldering Issue,Minor,6443.31,411.03,17,1,5,May
+B-2026-0569,2026-05-22,Q2 2026,Line B,Evening,Wireless Earbuds,Vertex Materials,Battery Cell,1000,972,28,2.8,Cosmetic Damage,Critical,6013.76,383.63,18,1,5,May
+B-2026-0835,2026-05-22,Q2 2026,Line A,Morning,Smartphone X1,Nova Electronics,PCB,1000,957,43,4.3,Soldering Issue,Minor,9235.42,589.14,28,2,5,May
+B-2026-0849,2026-05-22,Q2 2026,Line C,Night,Wireless Earbuds,Apex Components,Back Cover,1000,970,30,3.0,Battery Fault,Minor,6443.31,411.03,21,1,5,May
+B-2026-0870,2026-05-22,Q2 2026,Line B,Evening,Smartphone X1,Prime Circuits,Display Module,1000,969,31,3.1,Soldering Issue,Minor,6658.09,424.73,15,1,5,May
+B-2026-0530,2026-05-23,Q2 2026,Line A,Night,Smartphone X2,Nova Electronics,Display Module,1000,951,49,4.9,Charging Failure,Major,10524.08,671.35,21,2,5,May
+B-2026-0627,2026-05-23,Q2 2026,Line B,Evening,Smartphone X2,Nova Electronics,Display Module,1000,956,44,4.4,Display Defect,Minor,9450.19,602.84,25,2,5,May
+B-2026-0642,2026-05-23,Q2 2026,Line A,Night,Smartwatch S2,Nova Electronics,Camera Module,1000,965,35,3.5,Cosmetic Damage,Major,7517.2,479.53,29,1,5,May
+B-2026-0665,2026-05-23,Q2 2026,Line B,Morning,Smartphone Lite,Prime Circuits,Camera Module,1000,970,30,3.0,Charging Failure,Major,6443.31,411.03,23,1,5,May
+B-2026-0521,2026-05-24,Q2 2026,Line B,Evening,Smartwatch S2,Vertex Materials,Charging Port,1000,979,21,2.1,Cosmetic Damage,Critical,4510.32,287.72,13,1,5,May
+B-2026-0577,2026-05-24,Q2 2026,Line A,Evening,Smartphone X2,Orion Plastics,Battery Cell,1000,974,26,2.6,Cosmetic Damage,Major,5584.21,356.22,14,1,5,May
+B-2026-0581,2026-05-24,Q2 2026,Line B,Evening,Smartwatch S2,Vertex Materials,PCB,1000,975,25,2.5,Soldering Issue,Minor,5369.43,342.52,17,1,5,May
+B-2026-0742,2026-05-24,Q2 2026,Line B,Morning,Smartphone X1,Vertex Materials,Display Module,1000,976,24,2.4,Soldering Issue,Minor,5154.65,328.82,10,1,5,May
+B-2026-0745,2026-05-24,Q2 2026,Line B,Evening,Smartphone Lite,Nova Electronics,Battery Cell,1000,940,60,6.0,Battery Fault,Major,12886.63,822.06,33,2,5,May
+B-2026-0865,2026-05-24,Q2 2026,Line B,Night,Smartphone X1,Vertex Materials,Camera Module,1000,968,32,3.2,Camera Misalignment,Major,6872.87,438.43,23,1,5,May
+B-2026-0601,2026-05-25,Q2 2026,Line D,Evening,Wireless Earbuds,Nova Electronics,Charging Port,1000,981,19,1.9,Charging Failure,Minor,4080.77,260.32,25,1,5,May
+B-2026-0658,2026-05-25,Q2 2026,Line A,Evening,Smartphone X2,Vertex Materials,Back Cover,1000,984,16,1.6,PCB Failure,Minor,3436.43,219.22,13,1,5,May
+B-2026-0686,2026-05-25,Q2 2026,Line D,Night,Smartphone Lite,Orion Plastics,Charging Port,1000,967,33,3.3,Cosmetic Damage,Minor,7087.65,452.13,19,1,5,May
+B-2026-0899,2026-05-25,Q2 2026,Line A,Morning,Smartphone X2,Prime Circuits,Camera Module,1000,982,18,1.8,Display Defect,Critical,3865.99,246.62,6,1,5,May
+B-2026-0575,2026-05-26,Q2 2026,Line B,Night,Smartphone X2,Nova Electronics,Charging Port,1000,946,54,5.4,Camera Misalignment,Major,11597.97,739.85,25,2,5,May
+B-2026-0655,2026-05-26,Q2 2026,Line D,Morning,Smartphone X2,Orion Plastics,Charging Port,1000,977,23,2.3,Soldering Issue,Major,4939.87,315.12,12,1,5,May
+B-2026-0659,2026-05-26,Q2 2026,Line A,Night,Smartphone X1,Vertex Materials,Display Module,1000,976,24,2.4,Camera Misalignment,Major,5154.65,328.82,16,1,5,May
+B-2026-0695,2026-05-26,Q2 2026,Line C,Night,Smartphone X1,Nova Electronics,Charging Port,1000,967,33,3.3,Soldering Issue,Major,7087.65,452.13,27,1,5,May
+B-2026-0729,2026-05-26,Q2 2026,Line C,Morning,Smartphone X1,Nova Electronics,PCB,1000,962,38,3.8,Soldering Issue,Minor,8161.53,520.64,8,1,5,May
+B-2026-0838,2026-05-26,Q2 2026,Line B,Morning,Smartphone X2,Nova Electronics,Battery Cell,1000,958,42,4.2,Cosmetic Damage,Minor,9020.64,575.44,14,1,5,May
+B-2026-0871,2026-05-26,Q2 2026,Line C,Night,Smartphone Lite,Nova Electronics,Display Module,1000,954,46,4.6,Display Defect,Minor,9879.75,630.24,23,2,5,May
+B-2026-0751,2026-05-27,Q2 2026,Line C,Night,Smartphone X2,Apex Components,PCB,1000,982,18,1.8,Soldering Issue,Major,3865.99,246.62,12,1,5,May
+B-2026-0792,2026-05-27,Q2 2026,Line A,Night,Smartwatch S2,Apex Components,Back Cover,1000,975,25,2.5,Battery Fault,Critical,5369.43,342.52,18,1,5,May
+B-2026-0836,2026-05-27,Q2 2026,Line D,Night,Smartphone Lite,Prime Circuits,Camera Module,1000,981,19,1.9,Battery Fault,Minor,4080.77,260.32,14,1,5,May
+B-2026-0848,2026-05-27,Q2 2026,Line C,Night,Smartphone X2,Nova Electronics,Back Cover,1000,958,42,4.2,Display Defect,Critical,9020.64,575.44,21,1,5,May
+B-2026-0644,2026-05-28,Q2 2026,Line B,Night,Smartwatch S2,Apex Components,Display Module,1000,961,39,3.9,Display Defect,Minor,8376.31,534.34,13,1,5,May
+B-2026-0470,2026-05-29,Q2 2026,Line B,Night,Smartphone X1,Orion Plastics,Display Module,1000,955,45,4.5,Soldering Issue,Minor,9664.97,616.54,24,2,5,May
+B-2026-0616,2026-05-29,Q2 2026,Line D,Night,Smartphone Lite,Orion Plastics,Charging Port,1000,978,22,2.2,Display Defect,Major,4725.1,301.42,14,1,5,May
+B-2026-0663,2026-05-29,Q2 2026,Line A,Evening,Smartphone X2,Prime Circuits,PCB,1000,984,16,1.6,Soldering Issue,Major,3436.43,219.22,12,1,5,May
+B-2026-0722,2026-05-29,Q2 2026,Line B,Evening,Smartphone X1,Vertex Materials,Back Cover,1000,981,19,1.9,Charging Failure,Minor,4080.77,260.32,18,1,5,May
+B-2026-0837,2026-05-29,Q2 2026,Line D,Evening,Smartphone X2,Nova Electronics,Display Module,1000,972,28,2.8,PCB Failure,Major,6013.76,383.63,10,1,5,May
+B-2026-0572,2026-05-30,Q2 2026,Line B,Night,Smartphone X1,Nova Electronics,Camera Module,1000,943,57,5.7,Camera Misalignment,Minor,12242.3,780.95,28,2,5,May
+B-2026-0603,2026-05-30,Q2 2026,Line C,Morning,Smartwatch S2,Apex Components,Charging Port,1000,983,17,1.7,Soldering Issue,Minor,3651.21,232.92,16,1,5,May
+B-2026-0604,2026-05-30,Q2 2026,Line C,Night,Smartphone X1,Nova Electronics,PCB,1000,970,30,3.0,Soldering Issue,Minor,6443.31,411.03,23,1,5,May
+B-2026-0724,2026-05-30,Q2 2026,Line A,Morning,Smartphone Lite,Prime Circuits,Battery Cell,1000,969,31,3.1,PCB Failure,Major,6658.09,424.73,17,1,5,May
+B-2026-0785,2026-05-30,Q2 2026,Line A,Night,Smartphone Lite,Nova Electronics,Display Module,1000,967,33,3.3,Battery Fault,Major,7087.65,452.13,31,1,5,May
+B-2026-0862,2026-05-30,Q2 2026,Line B,Night,Smartphone X1,Nova Electronics,Battery Cell,1000,947,53,5.3,Camera Misalignment,Minor,11383.19,726.15,29,2,5,May
+B-2026-0497,2026-05-31,Q2 2026,Line C,Evening,Wireless Earbuds,Nova Electronics,Display Module,1000,958,42,4.2,Display Defect,Minor,9020.64,575.44,22,1,5,May
+B-2026-0764,2026-05-31,Q2 2026,Line B,Evening,Smartphone X1,Prime Circuits,PCB,1000,963,37,3.7,Display Defect,Minor,7946.75,506.94,14,1,5,May
+B-2026-0861,2026-05-31,Q2 2026,Line B,Night,Smartphone Lite,Nova Electronics,PCB,1000,937,63,6.3,PCB Failure,Major,13530.96,863.16,36,2,5,May
+B-2026-0453,2026-06-01,Q2 2026,Line C,Night,Smartphone X2,Nova Electronics,Display Module,1000,978,22,2.2,Display Defect,Minor,4725.1,301.42,22,1,6,June
+B-2026-0568,2026-06-01,Q2 2026,Line C,Night,Smartphone Lite,Nova Electronics,PCB,1000,967,33,3.3,Battery Fault,Minor,7087.65,452.13,14,1,6,June
+B-2026-0586,2026-06-01,Q2 2026,Line C,Night,Smartphone X2,Nova Electronics,Camera Module,1000,954,46,4.6,Battery Fault,Major,9879.75,630.24,24,2,6,June
+B-2026-0648,2026-06-01,Q2 2026,Line B,Evening,Smartphone Lite,Nova Electronics,Display Module,1000,929,71,7.1,Camera Misalignment,Minor,15249.18,972.77,33,3,6,June
+B-2026-0693,2026-06-01,Q2 2026,Line A,Morning,Smartphone Lite,Prime Circuits,Display Module,1000,983,17,1.7,Charging Failure,Minor,3651.21,232.92,21,1,6,June
+B-2026-0694,2026-06-01,Q2 2026,Line A,Evening,Wireless Earbuds,Orion Plastics,Battery Cell,1000,981,19,1.9,Display Defect,Minor,4080.77,260.32,16,1,6,June
+B-2026-0878,2026-06-01,Q2 2026,Line A,Evening,Smartphone X2,Nova Electronics,PCB,1000,976,24,2.4,Battery Fault,Minor,5154.65,328.82,25,1,6,June
+B-2026-0898,2026-06-01,Q2 2026,Line D,Evening,Smartphone X2,Prime Circuits,Camera Module,1000,988,12,1.2,Camera Misalignment,Major,2577.33,164.41,6,0,6,June
+B-2026-0452,2026-06-02,Q2 2026,Line C,Morning,Smartphone Lite,Nova Electronics,Battery Cell,1000,967,33,3.3,PCB Failure,Minor,7087.65,452.13,22,1,6,June
+B-2026-0622,2026-06-02,Q2 2026,Line A,Evening,Smartphone X1,Apex Components,Battery Cell,1000,982,18,1.8,PCB Failure,Major,3865.99,246.62,14,1,6,June
+B-2026-0624,2026-06-02,Q2 2026,Line B,Morning,Smartphone X2,Nova Electronics,Display Module,1000,930,70,7.0,Display Defect,Minor,15034.4,959.07,38,2,6,June
+B-2026-0720,2026-06-02,Q2 2026,Line C,Morning,Smartphone Lite,Nova Electronics,PCB,1000,972,28,2.8,Soldering Issue,Major,6013.76,383.63,12,1,6,June
+B-2026-0773,2026-06-02,Q2 2026,Line C,Morning,Smartphone Lite,Prime Circuits,Display Module,1000,972,28,2.8,Soldering Issue,Minor,6013.76,383.63,15,1,6,June
+B-2026-0566,2026-06-03,Q2 2026,Line B,Evening,Smartphone X1,Apex Components,Charging Port,1000,981,19,1.9,Cosmetic Damage,Minor,4080.77,260.32,11,1,6,June
+B-2026-0676,2026-06-03,Q2 2026,Line A,Morning,Smartphone X1,Orion Plastics,Display Module,1000,946,54,5.4,PCB Failure,Critical,11597.97,739.85,25,2,6,June
+B-2026-0460,2026-06-04,Q2 2026,Line C,Morning,Smartphone Lite,Nova Electronics,Camera Module,1000,973,27,2.7,PCB Failure,Critical,5798.98,369.93,14,1,6,June
+B-2026-0513,2026-06-04,Q2 2026,Line B,Evening,Smartwatch S2,Prime Circuits,Battery Cell,1000,967,33,3.3,Soldering Issue,Critical,7087.65,452.13,30,1,6,June
+B-2026-0528,2026-06-04,Q2 2026,Line B,Morning,Smartphone X1,Prime Circuits,Back Cover,1000,981,19,1.9,Battery Fault,Critical,4080.77,260.32,18,1,6,June
+B-2026-0625,2026-06-04,Q2 2026,Line A,Night,Smartphone X1,Nova Electronics,Charging Port,1000,964,36,3.6,PCB Failure,Critical,7731.98,493.23,26,1,6,June
+B-2026-0633,2026-06-04,Q2 2026,Line C,Night,Smartwatch S2,Apex Components,Battery Cell,1000,977,23,2.3,Cosmetic Damage,Major,4939.87,315.12,13,1,6,June
+B-2026-0829,2026-06-04,Q2 2026,Line D,Night,Smartphone Lite,Vertex Materials,Display Module,1000,978,22,2.2,PCB Failure,Major,4725.1,301.42,17,1,6,June
+B-2026-0872,2026-06-04,Q2 2026,Line C,Night,Smartphone X2,Prime Circuits,Camera Module,1000,980,20,2.0,PCB Failure,Minor,4295.54,274.02,17,1,6,June
+B-2026-0890,2026-06-04,Q2 2026,Line B,Evening,Smartphone Lite,Prime Circuits,PCB,1000,972,28,2.8,Soldering Issue,Minor,6013.76,383.63,19,1,6,June
+B-2026-0554,2026-06-05,Q2 2026,Line C,Night,Smartphone X2,Apex Components,Camera Module,1000,953,47,4.7,Soldering Issue,Minor,10094.53,643.95,26,2,6,June
+B-2026-0749,2026-06-05,Q2 2026,Line C,Evening,Wireless Earbuds,Nova Electronics,Back Cover,1000,974,26,2.6,Display Defect,Critical,5584.21,356.22,18,1,6,June
+B-2026-0457,2026-06-06,Q2 2026,Line B,Night,Smartphone X1,Vertex Materials,Display Module,1000,980,20,2.0,Charging Failure,Major,4295.54,274.02,9,1,6,June
+B-2026-0666,2026-06-06,Q2 2026,Line B,Night,Smartphone X2,Nova Electronics,Back Cover,1000,945,55,5.5,Charging Failure,Minor,11812.74,753.55,25,2,6,June
+B-2026-0841,2026-06-06,Q2 2026,Line A,Night,Smartphone X1,Nova Electronics,Camera Module,1000,964,36,3.6,Cosmetic Damage,Major,7731.98,493.23,15,1,6,June
+B-2026-0502,2026-06-07,Q2 2026,Line C,Morning,Smartphone X2,Apex Components,Battery Cell,1000,979,21,2.1,Battery Fault,Minor,4510.32,287.72,20,1,6,June
+B-2026-0636,2026-06-07,Q2 2026,Line B,Night,Smartphone Lite,Nova Electronics,Display Module,1000,924,76,7.6,Camera Misalignment,Minor,16323.06,1041.27,25,3,6,June
+B-2026-0702,2026-06-07,Q2 2026,Line D,Night,Smartphone Lite,Vertex Materials,Charging Port,1000,977,23,2.3,Soldering Issue,Major,4939.87,315.12,17,1,6,June
+B-2026-0710,2026-06-07,Q2 2026,Line A,Evening,Smartphone X2,Vertex Materials,Charging Port,1000,976,24,2.4,Camera Misalignment,Major,5154.65,328.82,16,1,6,June
+B-2026-0573,2026-06-08,Q2 2026,Line C,Night,Wireless Earbuds,Apex Components,PCB,1000,966,34,3.4,Charging Failure,Minor,7302.42,465.83,18,1,6,June
+B-2026-0600,2026-06-08,Q2 2026,Line D,Evening,Smartphone X2,Apex Components,Battery Cell,1000,980,20,2.0,Display Defect,Major,4295.54,274.02,17,1,6,June
+B-2026-0649,2026-06-08,Q2 2026,Line B,Evening,Smartphone X2,Orion Plastics,PCB,1000,932,68,6.8,Soldering Issue,Minor,14604.85,931.67,38,2,6,June
+B-2026-0691,2026-06-08,Q2 2026,Line C,Night,Smartphone X1,Prime Circuits,PCB,1000,956,44,4.4,Display Defect,Minor,9450.19,602.84,18,2,6,June
+B-2026-0760,2026-06-08,Q2 2026,Line A,Morning,Smartwatch S2,Vertex Materials,Display Module,1000,976,24,2.4,Display Defect,Major,5154.65,328.82,22,1,6,June
+B-2026-0768,2026-06-08,Q2 2026,Line D,Morning,Smartphone X2,Apex Components,Battery Cell,1000,981,19,1.9,Soldering Issue,Minor,4080.77,260.32,12,1,6,June
+B-2026-0791,2026-06-08,Q2 2026,Line B,Night,Smartphone X2,Nova Electronics,Display Module,1000,918,82,8.2,Charging Failure,Major,17611.73,1123.48,34,3,6,June
+B-2026-0538,2026-06-09,Q2 2026,Line C,Morning,Smartphone X1,Prime Circuits,Display Module,1000,975,25,2.5,Display Defect,Minor,5369.43,342.52,18,1,6,June
+B-2026-0621,2026-06-09,Q2 2026,Line A,Evening,Smartphone X2,Apex Components,Back Cover,1000,980,20,2.0,Camera Misalignment,Critical,4295.54,274.02,20,1,6,June
+B-2026-0685,2026-06-09,Q2 2026,Line B,Morning,Smartwatch S2,Prime Circuits,Camera Module,1000,981,19,1.9,Camera Misalignment,Minor,4080.77,260.32,21,1,6,June
+B-2026-0719,2026-06-09,Q2 2026,Line C,Morning,Smartphone Lite,Nova Electronics,Charging Port,1000,971,29,2.9,Display Defect,Major,6228.54,397.33,19,1,6,June
+B-2026-0737,2026-06-09,Q2 2026,Line C,Night,Wireless Earbuds,Prime Circuits,Display Module,1000,984,16,1.6,Display Defect,Minor,3436.43,219.22,19,1,6,June
+B-2026-0739,2026-06-09,Q2 2026,Line C,Night,Smartphone X1,Vertex Materials,Battery Cell,1000,972,28,2.8,Battery Fault,Minor,6013.76,383.63,17,1,6,June
+B-2026-0748,2026-06-09,Q2 2026,Line C,Morning,Smartphone X2,Orion Plastics,PCB,1000,986,14,1.4,Battery Fault,Minor,3006.88,191.81,24,0,6,June
+B-2026-0545,2026-06-10,Q2 2026,Line B,Night,Smartphone X2,Nova Electronics,PCB,1000,942,58,5.8,Charging Failure,Minor,12457.08,794.66,29,2,6,June
+B-2026-0547,2026-06-10,Q2 2026,Line C,Evening,Smartphone X2,Prime Circuits,Battery Cell,1000,982,18,1.8,Soldering Issue,Minor,3865.99,246.62,20,1,6,June
+B-2026-0650,2026-06-10,Q2 2026,Line B,Evening,Smartphone X1,Prime Circuits,Camera Module,1000,980,20,2.0,Soldering Issue,Critical,4295.54,274.02,18,1,6,June
+B-2026-0891,2026-06-10,Q2 2026,Line B,Evening,Smartphone X1,Vertex Materials,PCB,1000,950,50,5.0,Charging Failure,Major,10738.86,685.05,29,2,6,June
+B-2026-0504,2026-06-11,Q2 2026,Line C,Night,Smartphone X1,Apex Components,Charging Port,1000,976,24,2.4,Charging Failure,Minor,5154.65,328.82,12,1,6,June
+B-2026-0542,2026-06-11,Q2 2026,Line D,Evening,Smartphone X1,Vertex Materials,Camera Module,1000,983,17,1.7,Display Defect,Major,3651.21,232.92,8,1,6,June
+B-2026-0613,2026-06-11,Q2 2026,Line B,Evening,Smartphone X1,Nova Electronics,Back Cover,1000,957,43,4.3,Charging Failure,Minor,9235.42,589.14,32,2,6,June
+B-2026-0732,2026-06-11,Q2 2026,Line A,Morning,Smartwatch S2,Prime Circuits,Charging Port,1000,977,23,2.3,Display Defect,Major,4939.87,315.12,14,1,6,June
+B-2026-0471,2026-06-12,Q2 2026,Line B,Night,Smartphone X1,Vertex Materials,PCB,1000,957,43,4.3,Battery Fault,Critical,9235.42,589.14,15,2,6,June
+B-2026-0523,2026-06-12,Q2 2026,Line B,Night,Smartphone X1,Nova Electronics,Battery Cell,1000,900,100,10.0,Charging Failure,Major,21477.72,1370.1,45,4,6,June
+B-2026-0562,2026-06-12,Q2 2026,Line C,Night,Smartphone X1,Nova Electronics,PCB,1000,980,20,2.0,Display Defect,Minor,4295.54,274.02,23,1,6,June
+B-2026-0594,2026-06-12,Q2 2026,Line C,Evening,Smartphone Lite,Nova Electronics,Battery Cell,1000,955,45,4.5,Camera Misalignment,Major,9664.97,616.54,27,2,6,June
+B-2026-0667,2026-06-12,Q2 2026,Line A,Evening,Smartphone X1,Prime Circuits,Display Module,1000,987,13,1.3,Battery Fault,Minor,2792.1,178.11,12,0,6,June
+B-2026-0458,2026-06-13,Q2 2026,Line C,Night,Wireless Earbuds,Nova Electronics,PCB,1000,964,36,3.6,Soldering Issue,Major,7731.98,493.23,23,1,6,June
+B-2026-0494,2026-06-13,Q2 2026,Line C,Morning,Wireless Earbuds,Vertex Materials,Camera Module,1000,969,31,3.1,Camera Misalignment,Minor,6658.09,424.73,19,1,6,June
+B-2026-0639,2026-06-13,Q2 2026,Line C,Morning,Smartphone X2,Apex Components,Display Module,1000,974,26,2.6,Battery Fault,Critical,5584.21,356.22,19,1,6,June
+B-2026-0708,2026-06-13,Q2 2026,Line B,Evening,Smartphone X2,Prime Circuits,Back Cover,1000,957,43,4.3,Battery Fault,Major,9235.42,589.14,26,2,6,June
+B-2026-0589,2026-06-14,Q2 2026,Line D,Night,Smartwatch S2,Nova Electronics,Display Module,1000,973,27,2.7,Display Defect,Major,5798.98,369.93,16,1,6,June
+B-2026-0756,2026-06-14,Q2 2026,Line B,Night,Wireless Earbuds,Prime Circuits,Back Cover,1000,982,18,1.8,Charging Failure,Major,3865.99,246.62,14,1,6,June
+B-2026-0883,2026-06-14,Q2 2026,Line B,Evening,Smartphone Lite,Nova Electronics,Back Cover,1000,975,25,2.5,Soldering Issue,Minor,5369.43,342.52,9,1,6,June
+B-2026-0477,2026-06-15,Q2 2026,Line C,Night,Smartphone X1,Nova Electronics,Display Module,1000,960,40,4.0,Camera Misalignment,Major,8591.09,548.04,18,1,6,June
+B-2026-0707,2026-06-15,Q2 2026,Line B,Night,Wireless Earbuds,Nova Electronics,Charging Port,1000,963,37,3.7,Battery Fault,Major,7946.75,506.94,12,1,6,June
+B-2026-0718,2026-06-15,Q2 2026,Line B,Night,Smartphone Lite,Prime Circuits,Back Cover,1000,957,43,4.3,PCB Failure,Minor,9235.42,589.14,17,2,6,June
+B-2026-0781,2026-06-15,Q2 2026,Line C,Morning,Smartphone X2,Apex Components,PCB,1000,979,21,2.1,Soldering Issue,Major,4510.32,287.72,23,1,6,June
+B-2026-0503,2026-06-16,Q2 2026,Line C,Night,Smartwatch S2,Orion Plastics,PCB,1000,973,27,2.7,Charging Failure,Minor,5798.98,369.93,17,1,6,June
+B-2026-0534,2026-06-16,Q2 2026,Line A,Morning,Wireless Earbuds,Vertex Materials,Battery Cell,1000,981,19,1.9,Camera Misalignment,Major,4080.77,260.32,17,1,6,June
+B-2026-0556,2026-06-16,Q2 2026,Line C,Evening,Smartphone X2,Vertex Materials,Display Module,1000,981,19,1.9,Display Defect,Minor,4080.77,260.32,17,1,6,June
+B-2026-0588,2026-06-16,Q2 2026,Line B,Night,Smartphone X2,Prime Circuits,Camera Module,1000,953,47,4.7,Charging Failure,Minor,10094.53,643.95,32,2,6,June
+B-2026-0632,2026-06-16,Q2 2026,Line B,Evening,Smartphone X2,Nova Electronics,PCB,1000,959,41,4.1,Display Defect,Minor,8805.86,561.74,18,1,6,June
+B-2026-0783,2026-06-16,Q2 2026,Line B,Night,Smartphone X1,Apex Components,Camera Module,1000,971,29,2.9,PCB Failure,Minor,6228.54,397.33,19,1,6,June
+B-2026-0451,2026-06-17,Q2 2026,Line C,Evening,Smartphone X2,Vertex Materials,Display Module,1000,977,23,2.3,Display Defect,Minor,4939.87,315.12,24,1,6,June
+B-2026-0640,2026-06-17,Q2 2026,Line B,Night,Smartphone X1,Vertex Materials,Charging Port,1000,968,32,3.2,PCB Failure,Major,6872.87,438.43,10,1,6,June
+B-2026-0645,2026-06-17,Q2 2026,Line B,Evening,Smartphone X2,Prime Circuits,Camera Module,1000,968,32,3.2,Cosmetic Damage,Minor,6872.87,438.43,21,1,6,June
+B-2026-0886,2026-06-17,Q2 2026,Line B,Evening,Smartwatch S2,Orion Plastics,Back Cover,1000,963,37,3.7,Camera Misalignment,Minor,7946.75,506.94,20,1,6,June
+B-2026-0480,2026-06-18,Q2 2026,Line B,Night,Wireless Earbuds,Vertex Materials,Camera Module,1000,954,46,4.6,PCB Failure,Major,9879.75,630.24,29,2,6,June
+B-2026-0539,2026-06-18,Q2 2026,Line C,Morning,Smartphone X2,Nova Electronics,Battery Cell,1000,964,36,3.6,Battery Fault,Major,7731.98,493.23,13,1,6,June
+B-2026-0713,2026-06-18,Q2 2026,Line D,Morning,Smartphone Lite,Vertex Materials,Charging Port,1000,981,19,1.9,Display Defect,Critical,4080.77,260.32,13,1,6,June
+B-2026-0564,2026-06-19,Q2 2026,Line A,Morning,Smartphone Lite,Nova Electronics,Display Module,1000,976,24,2.4,Battery Fault,Critical,5154.65,328.82,17,1,6,June
+B-2026-0674,2026-06-19,Q2 2026,Line D,Night,Smartphone X2,Nova Electronics,Charging Port,1000,975,25,2.5,Battery Fault,Minor,5369.43,342.52,28,1,6,June
+B-2026-0697,2026-06-19,Q2 2026,Line C,Morning,Smartphone X2,Vertex Materials,Battery Cell,1000,978,22,2.2,Battery Fault,Minor,4725.1,301.42,21,1,6,June
+B-2026-0847,2026-06-19,Q2 2026,Line B,Night,Smartphone X2,Apex Components,Display Module,1000,935,65,6.5,Battery Fault,Minor,13960.52,890.56,17,2,6,June
+B-2026-0873,2026-06-19,Q2 2026,Line C,Night,Wireless Earbuds,Apex Components,Charging Port,1000,980,20,2.0,Camera Misalignment,Minor,4295.54,274.02,18,1,6,June
+B-2026-0887,2026-06-19,Q2 2026,Line B,Morning,Smartphone X2,Orion Plastics,Back Cover,1000,969,31,3.1,PCB Failure,Minor,6658.09,424.73,18,1,6,June
+B-2026-0895,2026-06-19,Q2 2026,Line B,Night,Smartphone X1,Prime Circuits,Charging Port,1000,967,33,3.3,PCB Failure,Major,7087.65,452.13,19,1,6,June
+B-2026-0560,2026-06-20,Q2 2026,Line D,Night,Smartphone X2,Nova Electronics,PCB,1000,972,28,2.8,Battery Fault,Major,6013.76,383.63,23,1,6,June
+B-2026-0596,2026-06-20,Q2 2026,Line A,Evening,Smartphone X1,Orion Plastics,Display Module,1000,962,38,3.8,Camera Misalignment,Minor,8161.53,520.64,23,1,6,June
+B-2026-0743,2026-06-20,Q2 2026,Line A,Morning,Wireless Earbuds,Prime Circuits,Camera Module,1000,974,26,2.6,Camera Misalignment,Major,5584.21,356.22,18,1,6,June
+B-2026-0801,2026-06-20,Q2 2026,Line C,Night,Smartphone X1,Vertex Materials,PCB,1000,974,26,2.6,Display Defect,Minor,5584.21,356.22,25,1,6,June
+B-2026-0833,2026-06-20,Q2 2026,Line A,Morning,Smartwatch S2,Apex Components,Charging Port,1000,982,18,1.8,PCB Failure,Minor,3865.99,246.62,14,1,6,June
+B-2026-0464,2026-06-21,Q2 2026,Line B,Evening,Smartphone Lite,Prime Circuits,Back Cover,1000,966,34,3.4,Camera Misalignment,Major,7302.42,465.83,18,1,6,June
+B-2026-0510,2026-06-21,Q2 2026,Line A,Morning,Smartphone Lite,Orion Plastics,Battery Cell,1000,983,17,1.7,Battery Fault,Minor,3651.21,232.92,21,1,6,June
+B-2026-0511,2026-06-21,Q2 2026,Line B,Evening,Smartphone X1,Apex Components,Battery Cell,1000,972,28,2.8,Battery Fault,Minor,6013.76,383.63,22,1,6,June
+B-2026-0793,2026-06-21,Q2 2026,Line C,Night,Smartphone X1,Nova Electronics,Battery Cell,1000,956,44,4.4,Soldering Issue,Minor,9450.19,602.84,18,2,6,June
+B-2026-0563,2026-06-22,Q2 2026,Line A,Night,Wireless Earbuds,Vertex Materials,Charging Port,1000,970,30,3.0,Display Defect,Minor,6443.31,411.03,23,1,6,June
+B-2026-0669,2026-06-22,Q2 2026,Line A,Morning,Smartphone X1,Orion Plastics,PCB,1000,974,26,2.6,Cosmetic Damage,Minor,5584.21,356.22,12,1,6,June
+B-2026-0493,2026-06-23,Q2 2026,Line B,Night,Smartphone X2,Nova Electronics,Camera Module,1000,960,40,4.0,Display Defect,Minor,8591.09,548.04,28,1,6,June
+B-2026-0574,2026-06-23,Q2 2026,Line D,Evening,Smartphone Lite,Prime Circuits,Back Cover,1000,971,29,2.9,Battery Fault,Minor,6228.54,397.33,12,1,6,June
+B-2026-0799,2026-06-23,Q2 2026,Line C,Evening,Smartwatch S2,Nova Electronics,Charging Port,1000,966,34,3.4,Camera Misalignment,Major,7302.42,465.83,16,1,6,June
+B-2026-0868,2026-06-23,Q2 2026,Line A,Morning,Smartphone X2,Nova Electronics,Camera Module,1000,970,30,3.0,Display Defect,Major,6443.31,411.03,24,1,6,June
+B-2026-0690,2026-06-24,Q2 2026,Line C,Evening,Smartphone X2,Apex Components,PCB,1000,979,21,2.1,Display Defect,Minor,4510.32,287.72,13,1,6,June
+B-2026-0701,2026-06-24,Q2 2026,Line A,Evening,Smartphone X2,Nova Electronics,Camera Module,1000,961,39,3.9,Display Defect,Major,8376.31,534.34,25,1,6,June
+B-2026-0788,2026-06-24,Q2 2026,Line A,Night,Smartphone X2,Prime Circuits,Display Module,1000,980,20,2.0,Battery Fault,Critical,4295.54,274.02,20,1,6,June
+B-2026-0854,2026-06-24,Q2 2026,Line B,Night,Smartphone X1,Vertex Materials,Battery Cell,1000,962,38,3.8,Battery Fault,Minor,8161.53,520.64,14,1,6,June
+B-2026-0582,2026-06-25,Q2 2026,Line C,Evening,Smartphone Lite,Orion Plastics,PCB,1000,980,20,2.0,Soldering Issue,Critical,4295.54,274.02,16,1,6,June
+B-2026-0628,2026-06-25,Q2 2026,Line D,Evening,Smartphone X1,Prime Circuits,Camera Module,1000,982,18,1.8,Cosmetic Damage,Minor,3865.99,246.62,8,1,6,June
+B-2026-0762,2026-06-25,Q2 2026,Line D,Evening,Wireless Earbuds,Vertex Materials,Display Module,1000,982,18,1.8,Camera Misalignment,Major,3865.99,246.62,20,1,6,June
+B-2026-0826,2026-06-25,Q2 2026,Line D,Morning,Smartphone X2,Nova Electronics,Back Cover,1000,973,27,2.7,PCB Failure,Critical,5798.98,369.93,23,1,6,June
+B-2026-0551,2026-06-26,Q2 2026,Line A,Evening,Smartphone Lite,Vertex Materials,PCB,1000,987,13,1.3,Soldering Issue,Major,2792.1,178.11,11,0,6,June
+B-2026-0698,2026-06-26,Q2 2026,Line C,Evening,Smartphone Lite,Nova Electronics,Battery Cell,1000,967,33,3.3,Cosmetic Damage,Minor,7087.65,452.13,16,1,6,June
+B-2026-0723,2026-06-26,Q2 2026,Line A,Evening,Wireless Earbuds,Vertex Materials,Battery Cell,1000,979,21,2.1,Soldering Issue,Minor,4510.32,287.72,19,1,6,June
+B-2026-0481,2026-06-27,Q2 2026,Line B,Night,Smartphone X1,Nova Electronics,Display Module,1000,960,40,4.0,Soldering Issue,Major,8591.09,548.04,21,1,6,June
+B-2026-0765,2026-06-27,Q2 2026,Line B,Evening,Smartphone X1,Prime Circuits,Display Module,1000,975,25,2.5,Charging Failure,Minor,5369.43,342.52,11,1,6,June
+B-2026-0472,2026-06-28,Q2 2026,Line B,Morning,Smartwatch S2,Prime Circuits,Charging Port,1000,964,36,3.6,Display Defect,Critical,7731.98,493.23,26,1,6,June
+B-2026-0699,2026-06-28,Q2 2026,Line D,Night,Smartphone X1,Nova Electronics,Camera Module,1000,970,30,3.0,Battery Fault,Major,6443.31,411.03,20,1,6,June
+B-2026-0844,2026-06-28,Q2 2026,Line A,Night,Smartphone X1,Orion Plastics,Camera Module,1000,983,17,1.7,Battery Fault,Minor,3651.21,232.92,14,1,6,June
+B-2026-0864,2026-06-28,Q2 2026,Line B,Evening,Smartphone X2,Vertex Materials,Display Module,1000,982,18,1.8,Camera Misalignment,Critical,3865.99,246.62,18,1,6,June
+B-2026-0638,2026-06-29,Q2 2026,Line C,Night,Smartphone X1,Orion Plastics,Battery Cell,1000,976,24,2.4,PCB Failure,Major,5154.65,328.82,7,1,6,June
+B-2026-0700,2026-06-29,Q2 2026,Line C,Night,Wireless Earbuds,Apex Components,Back Cover,1000,977,23,2.3,Battery Fault,Minor,4939.87,315.12,17,1,6,June
+B-2026-0771,2026-06-29,Q2 2026,Line B,Evening,Smartphone X2,Nova Electronics,Battery Cell,1000,944,56,5.6,Display Defect,Major,12027.52,767.25,31,2,6,June
+B-2026-0834,2026-06-29,Q2 2026,Line C,Night,Smartphone Lite,Nova Electronics,Camera Module,1000,937,63,6.3,Cosmetic Damage,Minor,13530.96,863.16,28,2,6,June
+B-2026-0840,2026-06-29,Q2 2026,Line B,Morning,Wireless Earbuds,Vertex Materials,Display Module,1000,974,26,2.6,Camera Misalignment,Major,5584.21,356.22,20,1,6,June
+B-2026-0486,2026-06-30,Q2 2026,Line C,Night,Wireless Earbuds,Nova Electronics,Back Cover,1000,988,12,1.2,Soldering Issue,Critical,2577.33,164.41,13,0,6,June
+B-2026-0531,2026-06-30,Q2 2026,Line C,Night,Smartphone Lite,Vertex Materials,PCB,1000,976,24,2.4,Soldering Issue,Minor,5154.65,328.82,11,1,6,June
+B-2026-0549,2026-06-30,Q2 2026,Line C,Evening,Smartphone X2,Orion Plastics,Display Module,1000,977,23,2.3,Display Defect,Major,4939.87,315.12,23,1,6,June
+B-2026-0590,2026-06-30,Q2 2026,Line B,Night,Smartphone X1,Nova Electronics,Back Cover,1000,947,53,5.3,Charging Failure,Critical,11383.19,726.15,26,2,6,June
+B-2026-0652,2026-06-30,Q2 2026,Line B,Night,Smartphone Lite,Vertex Materials,Battery Cell,1000,974,26,2.6,Charging Failure,Major,5584.21,356.22,21,1,6,June
+B-2026-0858,2026-06-30,Q2 2026,Line A,Night,Wireless Earbuds,Prime Circuits,PCB,1000,973,27,2.7,Display Defect,Major,5798.98,369.93,18,1,6,June
+B-2026-0892,2026-06-30,Q2 2026,Line C,Evening,Wireless Earbuds,Nova Electronics,Display Module,1000,965,35,3.5,Battery Fault,Minor,7517.2,479.53,11,1,6,June

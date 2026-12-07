@@ -4,10 +4,6 @@
 
 Finding where a 3-hospital chain has long appointment queues, and which departments have spare capacity to absorb extra patients.
 
-<p align="center">
-  <img src="power%20Bi/dashboard2.png" alt="Power BI dashboard" width="850">
-</p>
-
 ---
 
 ## 📌 Table of Contents

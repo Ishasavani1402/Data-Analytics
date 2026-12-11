@@ -53,6 +53,14 @@ last_transaction_date = STR_TO_DATE(
 );
 
 select * from bank;
-
+truncate table bank;
 
 -- analysis -- 
+-- top 5 customer by transaction activity in each year -- 
+with a as (select signup_year , customer_id , customer_name , round(avg(monthly_txn_count),2) as avg_monthly_txn_count , 
+round(avg(avg_monthly_txn_amount),2) as monthly_txn_amnt , last_transaction_date ,
+dense_rank() over(partition by signup_year order by round(avg(avg_monthly_txn_amount),2) desc) as higest_txn_cnt 
+from bank group by customer_id , customer_name)
+select * from a where higest_txn_cnt between 1 and 5;
+
+
